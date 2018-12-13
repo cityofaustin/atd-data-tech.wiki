@@ -14,8 +14,6 @@ scp transfer files from local to remote directory:
 scp /Users/ZWL/Documents/GitHub/transportation-data-publishing/transportation-data-publishing/config/secrets.py liangz@atdatmsscript:transportation-data-publishing/transportation-data-publishing/config/
 ```
 
-Delete exceeding amount of files from a folder. Under the directory:
-
 
 ### Docker
 
