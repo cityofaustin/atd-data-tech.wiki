@@ -15,45 +15,47 @@ scp /Users/ZWL/Documents/GitHub/transportation-data-publishing/transportation-da
 ```
 
 
+# Docker
+
 ### Docker
 
-start docker
+Start docker engine
 
 ```
 sudo systemctl start docker
 ```
 
-view all images
+View all images
 
 ```
 sudo docker images
 ```
 
-show running containers
+Show running containers
 
 ```
 sudo docker ps
 ```
 
-show all containers
+Show all containers
 
 ```
 sudo docker ps -a
 ```
 
-build image from Dockerfile
+Build image from Dockerfile
 
 ```
 docker build --no-cache -t my-docker-image-name .
 ```
 
-run docker container in interactive mode and mount local volume inside container:
+Run docker container in interactive mode and mount local volume inside container:
 
 ```
 sudo docker run -it -v /home/liangz:/app --rm -w /app/transportation-data-deploy atddocker/tdp bash    
 ```
 
-close a container:
+Start docker with [docker-compose](https://docs.docker.com/compose/):
 
 ```
 sudo `which  docker-compose` restart
