@@ -4,10 +4,11 @@
 
 From parent directory of package:
 
-`pip install -e <your package name>`
+```bash
+$ pip install -e <your package name>
+```
 
-
-### Updating and Publishing Packages to PyPi
+### Updating and Publishing Packages to PyPi:
 
 See [Packaging Python Projects (`python.org`)](https://packaging.python.org/tutorials/packaging-projects/)
 
@@ -23,8 +24,12 @@ See [Packaging Python Projects (`python.org`)](https://packaging.python.org/tuto
 
 3. From the same directory as `setup.py` build the new version:
 
-    `$ python setup.py bdist_wheel --universal`
+    ```bash
+    $ python setup.py bdist_wheel --universal
+    ```
 
 4. Upload the new version to [PyPi](http://pypi.org). (You'll be prompted to enter your username/password):
-
-    `$ twine upload dist/*`
+    
+    ```bash
+    $ twine upload dist/*
+    ```
