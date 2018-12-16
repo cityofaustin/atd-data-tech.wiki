@@ -63,60 +63,14 @@ sudo `which  docker-compose` restart
 
 ### Amazon AWS
 
-connect to prod 
+connect to instance
 
 ```
-ssh -i  "atd-transportation-data-ec2-01.pem" ec2-user@52.87.188.173
+ssh -i "<rse_key_filename>"  ec2-user@<server_ip>
 ```
-
-connect to test 
-
-```
-ssh -i "atd-transportation-data-ec2-01.pem"  ec2-user@18.209.221.101
-```
-
-### Start psql server/Instance
-
-start psql docker container:
-
-```
-sudo docker run --rm  -it --name psql -p 5432:5432 postgres bash
-```
-
-enter a running psql container
-
-```
-sudo docker exec -it  psql /bin/bash
-```
-
-start a psql session  inside the docker 
-
-```
-psql -h  atd-rodeo-test-01.cg5ybcpnkj4u.us-east-1.rds.amazonaws.com -p 5432 -U  atduser -d atd01
-```
-
-restart docker container to grab new tables:
-
-```
-sudo `which  docker-compose` restart
-```
-
-### Servers
-
 
 CiscoAnyConnectVPN:
 
 162.89.0.30/Telework
- 
-prod
 
-ssh publisher@atd-data01
- 
-new test
-
-ssh liangz@atd-data02
- 
-original test
-
-ssh liangz@atdatmsscript
 
