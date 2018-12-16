@@ -7,7 +7,7 @@ From parent directory of package:
 `pip install -e <your package name>`
 
 
-### Updating and Publishing Packages to PyPi:
+### Updating and Publishing Packages to PyPi
 
 See [Packaging Python Projects (`python.org`)](https://packaging.python.org/tutorials/packaging-projects/)
 
