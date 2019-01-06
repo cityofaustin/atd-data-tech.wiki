@@ -44,7 +44,8 @@ The source code for our dockless mobility tools is freely available in five repo
 
 Here are some handy queries for fetching dockless data summaries from the [OpenData Portal](http://data.austintexas.gov)
 
+### Scooter and Bike trips by Month/Year*
 
- 
+https://data.austintexas.gov/resource/7d8e-dm7r.json?$query=select avg(trip_duration)/60 as avg_duration_minutes, sum(trip_distance) * 0.000621371 as total_miles, avg(trip_distance) * 0.000621371 as avg_miles, count(trip_id) as total_trips, date_extract_m(start_time) as month, date_extract_y(start_time) as year where trip_distance * 0.000621371 >= 0.1 and trip_distance * 0.000621371 < 500 and trip_duration < 86400 group by year, month
 
  
