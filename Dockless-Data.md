@@ -42,7 +42,7 @@ The source code for our dockless mobility tools is freely available in five repo
  
 ## Reporting Queries
 
-Here are some handy queries for fetching dockless data summaries from the [OpenData Portal](http://data.austintexas.gov)
+Here are some handy queries for fetching dockless data summaries from the [Open Data Portal](http://data.austintexas.gov)
 
 ### Scooter and Bike trips by Month/Year*
 
