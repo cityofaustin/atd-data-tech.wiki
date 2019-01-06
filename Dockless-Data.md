@@ -1,0 +1,69 @@
+This page contains technical details related to our management of dockless mobility data.
+
+## Mobility Data Specification (MDS)
+We require dockless mobility operators to provide us with real-time trip reporting feeds in compliance with the [mobility data specification](). 
+ 
+
+## Public Trip Records and Privacy
+We believe strongly that we do our best work when we work openly. It’s why we’ve built all of our reporting infrastructure on top of open data, and we’re continuing that practice with dockless mobility data.
+
+We publish anonymized dockless trip records to our open data portal on an hourly basis. This dataset includes the static files from one operator, as well as well up-to-the-hour data reported by three others through the real-time feeds. 
+
+The dataset is [here](https://data.austintexas.gov/Transportation-and-Mobility/Dockless-Vehicle-Trips/7d8e-dm7r/).
+
+We have been very thoughtful about how we are approaching the release of this data. We are following the recommendations outlined in the Civic Analytics Network’s recent open letter, which was signed by Chief Data Officers and industry experts across the country. 
+
+Specifically, our trip records:
+
+
+
+Do not include any vendor-provided identifiers. The trip IDs and device IDs in our dataset are completely arbitrary and cannot be traced to a specific operator.
+ 
+
+Have start and end times rounded to the nearest 15 minutes.
+ 
+
+Use  latitude and longitude values rounded to three decimal degrees (roughly the area of a city block).
+ 
+
+Reporting Dashboard
+
+You can view monthly dockless trip summaries here:
+
+http://transportation.austintexas.io/dockless-data/
+
+
+This is a public website that pulls directly from our public datasets. Because we do not have real-time data from two providers, the December trip counts do not include their data. All data through November is current and complete.
+
+ 
+
+ 
+
+Trip Explorer
+
+We have built an interactive web map which visualizes where dockless trips are starting and ending. We’re calling it the Dockless Data Explorer, available here:
+
+http://dockless.austintexas.io 
+
+ 
+
+As data geeks, we're really excited about this tool, and we welcome your feedback.
+
+ 
+
+Open Source
+
+The source code for our dockless mobility tools is freely available in five repositories (and counting):
+
+ 
+
+https://github.com/cityofaustin/transportation-dockless-processing
+https://github.com/cityofaustin/transportation-datahub
+https://github.com/cityofaustin/transportation-dockless-api
+https://github.com/cityofaustin/transportation-dockless-dataviz
+https://github.com/cityofaustin/mds-provider-client
+ 
+
+ 
+
+ 
