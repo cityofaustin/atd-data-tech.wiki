@@ -40,6 +40,10 @@ The source code for our dockless mobility tools is freely available in five repo
 - [Dockless Dataviz](https://github.com/cityofaustin/transportation-dockless-dataviz)
 - [MDS Provider Client](https://github.com/cityofaustin/mds-provider-client)
  
+## Reporting Queries
+
+Here are some handy queries for fetching dockless data summaries from the [OpenData Portal](http://data.austintexas.gov)
+
 
  
 
