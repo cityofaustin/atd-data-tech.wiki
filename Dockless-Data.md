@@ -34,7 +34,7 @@ We have built an interactive web map which visualizes where dockless trips are s
 
 The source code for our dockless mobility tools is freely available in five repositories (and counting):
 
-- [Dockless Data Process)[https://github.com/cityofaustin/transportation-dockless-processing]
+- [Dockless Data Processing](https://github.com/cityofaustin/transportation-dockless-processing]
 - [Transportation Datahub](https://github.com/cityofaustin/transportation-datahub)
 - [Dockless API](https://github.com/cityofaustin/transportation-dockless-api)
 - [Dockless Dataviz](https://github.com/cityofaustin/transportation-dockless-dataviz)
