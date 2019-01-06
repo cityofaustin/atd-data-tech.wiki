@@ -3,6 +3,12 @@ This page contains technical details related to our management of dockless mobil
 ## Mobility Data Specification (MDS)
 We require dockless mobility operators to provide us with real-time trip reporting feeds in compliance with the [mobility data specification](https://github.com/CityOfLosAngeles/mobility-data-specification). 
  
+## Data Capture
+We collect dockless trip records from each provider using a [Python mds client]() which stores processed data in a [Postgrest](http://postgrest.org) database.
+
+- [transportation-dockless-processing](https://github.com/cityofaustin/transportation-dockless-processing)
+- [MDS Provider Client](https://github.com/cityofaustin/mds-provider-client)
+
 ## Public Trip Records and Privacy
 We believe strongly that we do our best work when we work openly. It’s why we’ve built all of our reporting infrastructure on top of open data, and we’re continuing that practice with dockless mobility data.
 
