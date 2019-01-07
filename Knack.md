@@ -24,25 +24,25 @@ Store copies of your private key and x509 cert. Do **NOT** share the private key
 
 **Provider type**: SAML 1.1 or 2.0
 
-Provider Entry Point: Use the “EndpointReference” field in the CTM-provided metadata. Currently it is: https://sts.austintexas.gov/adfs/ls/
+**Provider Entry Point**: Use the “EndpointReference” field in the CTM-provided metadata. Currently it is: `https://sts.austintexas.gov/adfs/ls/`
 
-Issuer: Use the “xmlns” value from the EntityDescriptor in the metadata. Currently it is: urn:oasis:names:tc:SAML:2.0:metadata
+**Issuer**: Use the “xmlns” value from the EntityDescriptor in the metadata. Currently it is: urn:oasis:names:tc:SAML:2.0:metadata
 
-Identity Provider's certificate: Find the provider certificate is in the metadata under the Signature tag, then the KeyInfo tag, then the X509Certificate tag. You will need to copy the text from the certificate and paste it into the Knack field. Note that you will also need to prepend -----BEGIN CERTIFICATE----- and append -----END CERTIFICATE----- to the data you paste in the certificate field.
+**Identity Provider's certificate**: Find the provider certificate in the metadata under the Signature tag, then the KeyInfo tag, then the X509Certificate tag. You will need to copy the text from the certificate and paste it into the Knack field. Note that you will also need to prepend `-----BEGIN CERTIFICATE-----` and append `-----END CERTIFICATE-----` to the data you paste in the certificate field.
 
 If you can’t figure out which cert to pull from the metadata, just ask CTM directly for their ADFS certificate.
 
-Private signing certificate: Leave this blank.
+**Private signing certificate**: Leave this blank.
 
-Decryption private certificate: Paste your private key from step 2 here.
+**Decryption private certificate**: Paste your private key from step 2 here.
 
-Decryption public certificate: Paste your public certificate from step 2 here.
+**Decryption public certificate**: Paste your public certificate from step 2 here.
 
-Logout URL: Blank
+**Logout URL**: Blank
 
-Authentication Context: Blank
+**Authentication Context**: Blank
 
-ID Property: Find the windowsaccountname claim assertion in the metadata. You will need to copy/paset the entire uri into the Knack form. Currently it is: http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname
+**ID Property**: Find the windowsaccountname claim assertion in the metadata. You will need to copy/paste the entire URI into the Knack form. Currently it is: `http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname`
 
 ## Current Supported Applications
 
