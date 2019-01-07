@@ -7,6 +7,13 @@
 ## Minimum Project Requirements
 - Application page in the [ATD Date Inventory](https://atd.knack.com/dts#datasets)
 
+## Best Practices
+
+** Under Construction **
+
+## Knackpy
+Knackpy](https://github.com/cityofaustin/knackpy) is a Python client for interacting with Knack applications. We use it to integrate Knack with other software systems.
+
 ## ADFS Configuration
 
 Knack supports Active Directory Single Sign On (SSO). Here's how to set it up.
