@@ -1,4 +1,4 @@
-This page contains technical details related to our management of dockless mobility data.
+This page contains technical details related to our management of dockless mobility data (e-scooters, bicycles, etc).
 
 ## Mobility Data Specification (MDS)
 We require dockless mobility operators to provide us with real-time trip reporting feeds in compliance with the [mobility data specification](https://github.com/CityOfLosAngeles/mobility-data-specification). 
