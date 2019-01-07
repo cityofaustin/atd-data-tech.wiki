@@ -7,9 +7,9 @@
 ## Minimum Project Requirements
 - Application page in the [ATD Date Inventory](https://atd.knack.com/dts#datasets)
 
-## ADFS
+## ADFS Configuration
 
-How to configure Active Directory Single Sign On (SSO) for a Knack Application
+Knack supports Active Directory Single Sign On (SSO). Here's how to set it up.
 
 1. As a first step, open a help desk ticket and let them know you’d like to configure ADFS for one of your applications. They will need to provide you with their ADFS metadata, which contains configuration data for completing the setup. At time of writing, that data was available here:
 https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
