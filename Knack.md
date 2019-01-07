@@ -12,7 +12,7 @@
 ** Under Construction **
 
 ## Knackpy
-Knackpy](https://github.com/cityofaustin/knackpy) is a Python client for interacting with Knack applications. We use it to integrate Knack with other software systems.
+[Knackpy](https://github.com/cityofaustin/knackpy) is our Python client for interacting with Knack applications. We use it to integrate Knack with other software systems.
 
 ## ADFS Configuration
 
