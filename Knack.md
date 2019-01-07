@@ -42,7 +42,7 @@ If you can’t figure out which cert to pull from the metadata, just ask CTM dir
 
 **Authentication Context**: Blank
 
-**ID Property**: Find the windowsaccountname claim assertion in the metadata. You will need to copy/paste the entire URI into the Knack form. Currently it is: `http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname`
+**ID Property**: Find the `windowsaccountname` claim assertion in the metadata. You will need to copy/paste the entire URI into the Knack form. Currently it is: `http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname`
 
 ## Current Supported Applications
 
