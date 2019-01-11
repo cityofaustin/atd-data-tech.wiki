@@ -14,7 +14,12 @@
 - Knack custom password settings
 - ADFS
 
-** Under Construction **
+## Style Guide
+ 
+- Banner Image
+- Colors
+- Icons
+- Layout
 
 ## Knackpy
 [Knackpy](https://github.com/cityofaustin/knackpy) is our Python client for interacting with Knack applications. We use it to integrate Knack with other software systems.
