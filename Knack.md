@@ -9,6 +9,11 @@
 
 ## Best Practices
 
+### Password Control
+
+- Knack custom password settings
+- ADFS
+
 ** Under Construction **
 
 ## Knackpy
