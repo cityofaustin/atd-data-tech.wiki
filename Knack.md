@@ -113,7 +113,7 @@ Finance and Purchasing System
 
 ROW Portal
 
-**##Knack Change Log**
+## Knack Change Log
 
 Whenever you make changes to a production Knack application, log those changes here. To do so:
    1.  Go to the change log (it's available via the Admin menu): [Change Log](https://atd.knack.com/dts#change-log/)/
