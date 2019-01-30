@@ -21,6 +21,7 @@ Other questions to ask are:
 
 ## Best Practices
 **Project Documentation**
+
 Technical documentation for any type of technical design work, especially the app work we perform using Knack, is key to support and explain product functionality, project related information and allow for discussing all significant questions arising between stakeholders and the development team.  All technical products, whether a single page application or a large, robust application, requires some level of related documentation.  There’s several types and levels of documentation created throughout the software development life cycle:
 
 * **Planning**:  Stakeholders, UI team and dev team (for us, it may be the same person) all contribute to producing the WHAT and HOW of the system requirements.  
@@ -34,9 +35,11 @@ Technical documentation for any type of technical design work, especially the ap
 * Final Report: Complete package of all reports and documentation.
 
 **Code Documentation**
+
 Keeping our code and data well organized and documented means keeping all files associated with the project organized, thus easily tracking and managing all key decisions with regard to them.  Creating a ‘ReadMe file’, which can take a variety of different forms and lengths, should describe the key code and data files of the project and how they interact. ReadMe files, which are ‘living documents’ throughout the lifecycle of the project, can include information on any user-written commands used as well as guidelines on interpretation of particular variables or processes.  Keeping this document current could make a huge difference when/if a project handoff occurs. 
 
 **Code Versioning**
+
 For collaborative work on code, we should consider using a web platform that facilitates collaborative code writing, as well as tracking versions and tasks (I think we’re currently using GitHub).  Choose a platform that can facilitate keeping track of files and information them over time.  Without version control, developers will eventually fall victim to overwriting good code or making changes to code that didn’t need changing. By not using a VCS, we are professionally negligent. 
 Key options considerations/:  
 * Open source?
