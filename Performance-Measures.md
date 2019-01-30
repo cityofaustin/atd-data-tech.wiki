@@ -1,7 +1,7 @@
 # How to manage performance measures in the Data Tracker
 http://transportation.austintexas.io/data-tracker/#home/performance-measures/
 
-Performance measures are tracked in three objects:
+Performance measures are tracked in these objects:
 - `performance_measures`
 	Contains core information about the performance measure, such as the ID, name, and division.
 - `performance_measures_fiscal`
