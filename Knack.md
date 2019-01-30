@@ -101,17 +101,21 @@ If you can’t figure out which cert to pull from the metadata, just ask CTM dir
 
 ## Current Supported Applications
 
-Austin Transportation Data Tracker | Production
+* Austin Transportation Data Tracker | Production
 
-ATD Visitor Sign-In
+* ATD Visitor Sign-In
 
-Bike Share
+* Bike Share
 
-Data and Technology Services Portal
+* Data and Technology Services Portal
 
-Finance and Purchasing System
+* Finance and Purchasing System
 
-ROW Portal
+* ROW Portal
+
+* Parking Enterprise Reporting Portal
+
+* Street Banners Program Portal
 
 ## Knack Change Log
 
