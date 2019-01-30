@@ -3,18 +3,28 @@ http://transportation.austintexas.io/data-tracker/#home/performance-measures/
 
 Performance measures are tracked in these objects:
 - `performance_measures`
-	Contains core information about the performance measure, such as the ID, name, and division.
+
+Contains core information about the performance measure, such as the ID, name, and division.
+
 - `performance_measures_fiscal`
-	Contains information about the performance measure for the given fiscal year. This is the object that needs to be updated on an annual basis, and it contains formulas that roll up the monthly/quarterly/fiscal reporting. Performance measures reporting frequency (monthly/quarterly/annualy) can change from year to year, so that information is also capture here. Relationship: Many performance_measures_fiscal relate to one performance_measure.
+
+Contains information about the performance measure for the given fiscal year. This is the object that needs to be updated on an annual basis, and it contains formulas that roll up the monthly/quarterly/fiscal reporting. Performance measures reporting frequency (monthly/quarterly/annualy) can change from year to year, so that information is also capture here. Relationship: Many performance_measures_fiscal relate to one performance_measure.
+
 - `performance_measures_monthy`
+
 User-submitted entries which provide the actual reported values for each performance measure. Many performance_measures_monthy relates to one performance_measures_fiscal.
+
 - `performance_measures_quarterly`
+
 User-submitted entries which provide the actual reported values for each performance measure. Many performance_measures_monthy relates to one performance_measures_fiscal.
+
 - `performance_measures_annualy`
+
 User-submitted entries which provide the actual reported values for each performance measure. Many performance_measures_monthy relates to one performance_measures_fiscal.
 
 
 ## Annual Updates
+
 The `performance_measures_fiscal` must be created on an annual basis so that end-users can append monthy/quarterly/annual reports to them. This is accomplished via batch import to Knack, and can be done for multiple fiscal years at once, with the expectation that some measures will have to be manually added or removed based on department determination.
 
 By following these steps you will export, modify, and re-import the performance measure data to meet the current fiscal year need.
