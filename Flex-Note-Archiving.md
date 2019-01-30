@@ -1,4 +1,4 @@
-# 311 Service REquest Flex Note Archiving
+# 311 Service Request Flex Note Archiving
 
 When we receive a 311 Service Requests record from our CSR integration, we also receive  related "Flex Notes" which contain additional SR attributes specific to each SR type. 
 
