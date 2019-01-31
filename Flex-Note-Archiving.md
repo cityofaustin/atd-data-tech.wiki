@@ -36,6 +36,8 @@ In the event that a user wants to view any flex notes which are no longer in the
 
 5. Now it's time to batch delete the flex note records. From the `csr_flex_notes` records view in the builder, click on the **Delete** drop-down, and choose **Batch Delete**
 
-6. Apply the same filters as defined in step 3, and click **Next**. On the next screen you will be prompted to confirm the delete. Verify that the # of records to be deleted matches the results from step 4. Click **Delete Records** to confirm your delete.
+6. Apply the same filters as defined in step 3, and click **Next**. On the next screen you will be prompted to confirm the delete. Verify that the # of records to be deleted matches the results from step 4.
 
-7. Lastly, update the [DTS Change Log](http://atd.knack.com/dts#change-log/) and note how many records were deleted.
+7. Click **Delete Records** to confirm your delete.
+
+8. Lastly, update the [DTS Change Log](http://atd.knack.com/dts#change-log/) and note how many records were deleted.
