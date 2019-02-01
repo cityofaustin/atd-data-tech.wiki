@@ -31,8 +31,8 @@ Technical documentation for any type of technical design work, especially the ap
 * **System documentation**:  Represents documents that describe the system itself and its parts. It includes requirements documents, design decisions, architecture descriptions, program source code, and help guides.
 * **Installation Guides**: Covers manuals that are mainly prepared for end-users of the product and system administrators. User documentation includes tutorials, user guides, troubleshooting manuals, installation, and reference manuals.
 * **Process documentation**: Represents all documents produced during development and maintenance that describe… well, process. The common examples of process-related documents are standards, project documentation, such as project plans, test schedules, reports, meeting notes, or even business correspondence.
-* User Manuals**: Shows install/uninstall/maintenance procedures which may include how to use the system.
-* Final Report****: Complete package of all reports and documentation.
+* **User Manuals**: Shows install/uninstall/maintenance procedures which may include how to use the system.
+* **Final Report**: Complete package of all reports and documentation.
 
 **Code Documentation**
 
