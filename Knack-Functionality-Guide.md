@@ -1,4 +1,4 @@
-# **CONVERTING CREATED TO MONTH NAME**
+## **Converting "Created Date" to Month Name**
 1. Create Field: **CREATED_MONTH_FORMULA** - "equation" field type
 formula: getDateMonth({CREATED_DATE})
 
