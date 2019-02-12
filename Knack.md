@@ -133,8 +133,9 @@ Whenever you make changes to a production Knack application, log those changes h
 ## Knack Editing Calendar
 Prior to editing Knack applications, it's important to log your work, and schedule, in the Knack Editing Calendar.  This helps those who'll be using the application of potential changes to the system, while using the system. If major changes are happening, the user may want to avoid the app until the maintenance/work is complete. Here are the steps:
    1.  Go to [DTS Portal ](https://atd.knack.com/dts#home2/)
-   2.  Select any of the button options and sign in
-   3.  Choose 'Admin' menu located in the banner
-   4.  Select "Knack Calendar" from the list of values
-   5.  Select Date/Time within the calendar (This will prompt more menu items
+   2.  Select any of the button options and **'Sign in'**
+   3.  Choose '**Admin'** menu located in the banner
+   4.  Select **'Knack Calendar'** from the list of values
+   5.  Select the **'Date/Time'** to reflect your work (This will prompt more menu items)
    6.  Fill in all required information
+   7.  Select **'Submit'**
