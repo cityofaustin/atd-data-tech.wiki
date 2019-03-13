@@ -12,9 +12,7 @@ We collect dockless trip records from each provider using a [Python mds client](
 ## Public Trip Records and Privacy
 We believe strongly that we do our best work when we work openly. It’s why we’ve built all of our reporting infrastructure on top of open data, and we’re continuing that practice with dockless mobility data.
 
-We publish anonymized dockless trip records to our open data portal on an hourly basis. This dataset includes the static files from one operator, as well as well up-to-the-hour data reported by three others through the real-time feeds. 
-
-The dataset is [here](https://data.austintexas.gov/Transportation-and-Mobility/Dockless-Vehicle-Trips/7d8e-dm7r/).
+We publish anonymized dockless trip records to our open data portal on an hourly basis. The dataset is [here](https://data.austintexas.gov/Transportation-and-Mobility/Dockless-Vehicle-Trips/7d8e-dm7r/).
 
 We have been very thoughtful about how we are approaching the release of this data. We are following the recommendations outlined in the Civic Analytics Network’s recent [open letter](https://datasmart.ash.harvard.edu/news/article/civic-analytics-network-dockless-mobility-open-letter), which was signed by Chief Data Officers and industry experts across the country. 
 
