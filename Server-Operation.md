@@ -1,5 +1,23 @@
 # Bash Commands
 
+### Allocated Disk Space
+
+1. List volumes and usage:
+```bash
+df -h
+```
+
+2. Extend the volume (here, adding 8GB)
+```bash
+lvextend -L +8G /dev/mapper/root_vg-var_lv
+```
+
+3. Expand the volume:
+```bash
+sudo xfs_growfs /dev/mapper/root_vg-var_lv
+```
+4. All done.
+
 ### Miscellaneous:
 
 run all shell scripts inside a folder
