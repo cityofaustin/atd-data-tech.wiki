@@ -1,6 +1,6 @@
 # Bash Commands
 
-### Allocated Disk Space
+### Allocate Disk Space
 
 1. List volumes and usage:
 ```bash
