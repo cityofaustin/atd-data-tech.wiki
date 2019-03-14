@@ -4,19 +4,24 @@
 
 1. List volumes and usage:
 ```bash
-df -h
+$ df -h
 ```
 
-2. Extend the volume (here, adding 8GB)
+2. Check the free available space in the Volume group
 ```bash
-lvextend -L +8G /dev/mapper/root_vg-var_lv
+$ vgdisplay /dev/mapper/root_vg
 ```
 
-3. Expand the volume:
+3. Extend the volume (here, adding 8GB)
 ```bash
-sudo xfs_growfs /dev/mapper/root_vg-var_lv
+$ lvextend -L +8G /dev/mapper/root_vg-var_lv
 ```
-4. All done.
+
+4. Expand the volume:
+```bash
+$ sudo xfs_growfs /dev/mapper/root_vg-var_lv
+```
+5. All done.
 
 ### Miscellaneous:
 
