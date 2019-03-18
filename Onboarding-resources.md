@@ -6,12 +6,11 @@ Here's a bevy of links to get you started.
 - [Data and Performance Hub](http://transportation.austintexas.io/)
 - [Service Request Portal](http://atd.knack.com/dts)
 - [Slide decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
-- [Division SharePoint site](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
+- [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 
 ## Austin Transportation
-- [ATD SharePoint site](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
-https://cityofaustin.sharepoint.com/sites/ATD/HR/SitePages/Onboarding%20Resources.aspx
 - [ATD Github team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
+- [Department intranet](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
 
 ## City of Austin
 - [Github organization](https://github.com/cityofaustin)
@@ -19,13 +18,14 @@ https://cityofaustin.sharepoint.com/sites/ATD/HR/SitePages/Onboarding%20Resource
 - [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
 
 ## HR 
-- [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
-- [HR Portal](https://hrdcfprod.coacd.org/hrportal/)
+- [Official City holiday schedule](http://www.austintexas.gov/department/official-city-holidays)
+- [HR Portal](https://hrdcfprod.coacd.org/)
+- [Employee benefits](http://www.austintexas.gov/department/active-employee-benefits/)
 - [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
-- [Healthy Connections Program](http://cityspace.ci.austin.tx.us/services/healthyconnections)
+- [Healthy Connections](http://cityspace.ci.austin.tx.us/services/healthyconnections)
 - [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
 
-##Training
+## Training
 - [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 - [Workplace Harrassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
