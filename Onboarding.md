@@ -28,3 +28,19 @@ http://1password.com
 
 eTimesheets
 https://pwdweb.austintexas.gov/timesheet/pwd.cfm
+
+New and existing City of Austin Geographic Information System (GIS) users are encouraged to join the new GIS Community on Bloomfire to collaborate online with other GIS users across the city.
+
+The GIS Community offers all registered members the ability to post questions and get answers from other GIS users across the City. Users will also find the most up-to-date and complete collection of GIS help documentation located in the GIS Community.
+
+###GIS Knowledge Base Subcommittee Member/GIS Bloomfire Admin:
+- Paul Frank (Chair)
+- Lauren Avioli
+- Danny Haverlah
+- Diana Martin
+- Dwayne McClam
+- Chris McConnell
+- Ashley Parsons
+
+##Link to:
+- [City of Austin's Bloomfire GIS Community](https://austingis.bloomfire.com)
