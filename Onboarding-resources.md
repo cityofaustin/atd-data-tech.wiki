@@ -1,8 +1,8 @@
-Welcome to the Data & Technology Services Team!
+Welcome to the Data and Technology Services team! Here's a bevy of links to get you started. 
 
-## Team Resources
+## Data and Technology Services
 
-- [DTS Portal](http://atd.knack.com/dts)
+- [DTS Portal](http://atd.knack.com/dts) - 
 
 - [ATD Github Team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
 
@@ -32,7 +32,7 @@ Welcome to the Data & Technology Services Team!
 
 - PIO News Clips
 
-## HR 
+## City of Austin 
 
 - [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
 
@@ -45,3 +45,4 @@ Welcome to the Data & Technology Services Team!
 - [Workplace Harrasment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
 - [ATD SharePoint O365](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
+https://cityofaustin.sharepoint.com/sites/ATD/HR/SitePages/Onboarding%20Resources.aspx
