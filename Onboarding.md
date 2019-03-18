@@ -2,7 +2,7 @@ Welcome to the Data & Technology Services Team!
 
 ## Team Resources
 
-- [DTS Service Request Portal](http://atd.knack.com/dts)
+- [DTS Portal](http://atd.knack.com/dts)
 
 - [ATD Github Team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
 
