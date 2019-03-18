@@ -44,3 +44,15 @@ The GIS Community offers all registered members the ability to post questions an
 
 ##Link to:
 - [City of Austin's Bloomfire GIS Community](https://austingis.bloomfire.com)
+
+###Link to: 
+- [ATD SharePoint O365](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
+
+###Link to:
+- [DATMS SharePoint](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/default.aspx)
+
+**Knack PROD editing calendar** 
+- [Calendar link](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/Lists/Knack_editing_calendar/calendar.aspx)
+
+**Knack Leave calendar**
+- [Calendar link](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/Lists/DATMS%20Leave%20Calendar/calendar.aspx)
