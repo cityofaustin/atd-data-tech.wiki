@@ -1,21 +1,14 @@
 Welcome to the Data & Technology Services Team!
 
-## Policies
+## HR 
 
-Official City Holiday Schedule
-http://www.austintexas.gov/department/official-city-holidays
+- [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
 
-Online Earnings Statement
-https://www.ci.austin.tx.us/eaccess/default.cfm
+- [HR Portal](https://hrdcfprod.coacd.org/hrportal/)
 
-E-Timesheet Training (On-Network)
-http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx
+- [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
 
-HR Portal
-https://hrdcfprod.coacd.org/hrportal/
-
-Workplace Harrasment Training
-http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx
+- [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
 Cit of Austin Github
 https://github.com/cityofaustin
