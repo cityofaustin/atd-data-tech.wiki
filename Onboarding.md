@@ -22,6 +22,14 @@ Welcome to the Data & Technology Services Team!
 
 - [Misc. Slide Decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
 
+## Email Distribution Lists
+
+- ATD Data & Technology Services
+
+- ATD Department-Wide
+
+- PIO News Clips
+
 ## HR 
 
 - [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
