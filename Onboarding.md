@@ -56,3 +56,8 @@ The GIS Community offers all registered members the ability to post questions an
 
 **Knack Leave calendar**
 - [Calendar link](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/Lists/DATMS%20Leave%20Calendar/calendar.aspx)
+
+An anaconda channel is a central location to store python packages that power our scripts. 
+
+Here's the link to the channel.
+https://anaconda.org/atddatms/dashboard
