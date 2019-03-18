@@ -20,6 +20,8 @@ Welcome to the Data & Technology Services Team!
 
 - [City of Austin GIS Community Bloomfire](https://austingis.bloomfire.com)
 
+- [Misc. Slide Decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
+
 ## HR 
 
 - [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
