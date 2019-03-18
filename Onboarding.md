@@ -26,6 +26,8 @@ Welcome to the Data & Technology Services Team!
 
 - ATD Data & Technology Services
 
+- Office-location specific
+
 - ATD Department-Wide
 
 - PIO News Clips
