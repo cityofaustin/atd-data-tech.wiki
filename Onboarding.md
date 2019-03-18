@@ -10,6 +10,7 @@ Welcome to the Data & Technology Services Team!
 
 - [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
+- [Workplace Harrasment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 Cit of Austin Github
 https://github.com/cityofaustin
 
