@@ -10,7 +10,7 @@ Welcome to the Data & Technology Services Team!
 
 - [City of Austin Github Org](https://github.com/cityofaustin)
 
-- [DTS SharePoint](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/default.aspx)
+- [DTS SharePoint](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 
 - [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
 
