@@ -31,7 +31,8 @@ Here's a bevy of links to get you started.
 
 ## Tools
 - [1Password](http://1password.com)
-- [Team Anaconda Channel](https://anaconda.org/atddatms/dashboard)
+- [ATD Docker hub](https://hub.docker.com/u/atddocker)
+- [ATD Anaconda Channel](https://anaconda.org/atddatms/dashboard)
 
 ## Email distribution lists 
 - ATD Data & Technology Services
