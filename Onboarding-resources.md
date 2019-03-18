@@ -1,48 +1,40 @@
-Welcome to the Data and Technology Services team! Here's a bevy of links to get you started. 
+Welcome to the Data and Technology Services team! 👋
+
+Here's a bevy of links to get you started. 
 
 ## Data and Technology Services
+- [Data and Performance Hub](http://transportation.austintexas.io/)
+- [Service Request Portal](http://atd.knack.com/dts)
+- [Slide decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
+- [Division SharePoint site](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 
-- [DTS Portal](http://atd.knack.com/dts) - 
+## Austin Transportation
+- [ATD SharePoint site](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
+https://cityofaustin.sharepoint.com/sites/ATD/HR/SitePages/Onboarding%20Resources.aspx
+- [ATD Github team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
 
-- [ATD Github Team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
+## City of Austin
+- [Github organization](https://github.com/cityofaustin)
+- [GIS Community Bloomfire](https://austingis.bloomfire.com)
+- [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
 
-- [DTS Github Wiki](https://github.com/cityofaustin/transportation-data-tech/wiki/)
-
-- [City of Austin Github Org](https://github.com/cityofaustin)
-
-- [DTS SharePoint](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
-
+## HR 
+- [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
+- [HR Portal](https://hrdcfprod.coacd.org/hrportal/)
+- [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
+- [Healthy Connections Program](http://cityspace.ci.austin.tx.us/services/healthyconnections)
 - [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
 
-- [1Password](http://1password.com)
+##Training
+- [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
+- [Workplace Harrassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
+## Tools
+- [1Password](http://1password.com)
 - [Team Anaconda Channel](https://anaconda.org/atddatms/dashboard)
 
-- [City of Austin GIS Community Bloomfire](https://austingis.bloomfire.com)
-
-- [Misc. Slide Decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
-
-## Email Distribution Lists
-
+## Email distribution lists 
 - ATD Data & Technology Services
-
 - Office-location specific
-
 - ATD Department-Wide
-
 - PIO News Clips
-
-## City of Austin 
-
-- [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
-
-- [HR Portal](https://hrdcfprod.coacd.org/hrportal/)
-
-- [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
-
-- [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
-
-- [Workplace Harrasment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
-
-- [ATD SharePoint O365](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
-https://cityofaustin.sharepoint.com/sites/ATD/HR/SitePages/Onboarding%20Resources.aspx
