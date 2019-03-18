@@ -1,5 +1,23 @@
 Welcome to the Data & Technology Services Team!
 
+## Team Resources
+
+- [DTS Service Request Portal](http://atd.knack.com/dts)
+
+- [ATD Github Team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
+
+- [DTS Team Github Wiki](https://github.com/cityofaustin/transportation-data-tech/wiki/)
+
+- [City of Austin Github Org](https://github.com/cityofaustin)
+
+- [DTS SharePoint](https://cityofaustin.sharepoint.com/sites/ATD/DATMS/default.aspx)
+
+- [1Password](http://1password.com)
+
+- [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
+
+- [City of Austin's Bloomfire GIS Community](https://austingis.bloomfire.com)
+
 ## HR 
 
 - [Official City Holiday Schedule](http://www.austintexas.gov/department/official-city-holidays)
