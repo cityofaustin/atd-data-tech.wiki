@@ -36,7 +36,6 @@ Here's a bevy of links to get you started.
 - [ATD Docker hub](https://hub.docker.com/u/atddocker)
 - [ATD Anaconda Channel](https://anaconda.org/atddatms/dashboard)
 - [City of Austin Slack](https://austininnovation.slack.com/signup)— _our channel is #atd-data-tech_
-   - 
 
 ## Email distribution lists 
 - ATD Data & Technology Services
