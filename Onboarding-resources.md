@@ -35,8 +35,7 @@ Here's a bevy of links to get you started.
 - [1Password](http://1password.com)
 - [ATD Docker hub](https://hub.docker.com/u/atddocker)
 - [ATD Anaconda Channel](https://anaconda.org/atddatms/dashboard)
-- [Slack](https://slack.com/downloads/)
-   - [City of Austin workspace signup](https://austininnovation.slack.com/signup)— _our channel is #atd-data-tech_
+- [City of Austin Slack](https://austininnovation.slack.com/signup)— _our channel is #atd-data-tech_
    - 
 
 ## Email distribution lists 
