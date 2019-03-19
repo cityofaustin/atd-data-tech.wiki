@@ -7,6 +7,8 @@ Here's a bevy of links to get you started.
 - [DTS Portal](http://atd.knack.com/dts) - _Service Requests, Data Inventory, Technician Equipment Tracker_
 - [Slide decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
+- [Google Drive](https://drive.google.com/drive/folders/1fNmU-czryk5wJsn1gmb4WYUJJdut8Me7)
+- [G Drive]()
 
 ## Austin Transportation
 - [Public website](http://www.austintexas.gov/department/transportation)
@@ -16,8 +18,9 @@ Here's a bevy of links to get you started.
 ## City of Austin
 - [Github organization](https://github.com/cityofaustin)
 - [Open data portal](https://data.austintexas.gov/)
-- [GIS Community Bloomfire](https://austingis.bloomfire.com)
+- [GIS Community site](https://austingis.bloomfire.com)
 - [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
+- [Digital Services Style Guide](https://cityofaustin.github.io/digital-services-style-guide/introduction/) - _how to write for residents_
 
 ## HR 
 - [Official City of Austin holiday schedule](http://www.austintexas.gov/department/official-city-holidays)
