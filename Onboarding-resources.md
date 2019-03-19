@@ -4,16 +4,18 @@ Here's a bevy of links to get you started.
 
 ## Data and Technology Services
 - [Data and Performance Hub](http://transportation.austintexas.io/)
-- [Service Request Portal](http://atd.knack.com/dts)
+- [DTS Portal](http://atd.knack.com/dts) - _Service Requests, Data Inventory, Technician Equipment Tracker_
 - [Slide decks](https://drive.google.com/drive/folders/13VOg27m6HbaQPE5nso40tpKEVOCUQNdI)
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 
 ## Austin Transportation
+- [Public website](http://www.austintexas.gov/department/transportation)
 - [ATD Github team](https://github.com/orgs/cityofaustin/teams/austin-transportation)
 - [Department intranet](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
 
 ## City of Austin
 - [Github organization](https://github.com/cityofaustin)
+- [Open data portal](https://data.austintexas.gov/)
 - [GIS Community Bloomfire](https://austingis.bloomfire.com)
 - [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
 
@@ -25,7 +27,7 @@ Here's a bevy of links to get you started.
 - [Healthy Connections](http://cityspace.ci.austin.tx.us/services/healthyconnections)
 - [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
 
-## Training
+## Training 
 - [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 - [Workplace Harrassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
@@ -33,6 +35,9 @@ Here's a bevy of links to get you started.
 - [1Password](http://1password.com)
 - [ATD Docker hub](https://hub.docker.com/u/atddocker)
 - [ATD Anaconda Channel](https://anaconda.org/atddatms/dashboard)
+- [Slack](https://slack.com/downloads/)
+   - [City of Austin workspace signup](https://austininnovation.slack.com/signup)— _our channel is #atd-data-tech_
+   - 
 
 ## Email distribution lists 
 - ATD Data & Technology Services
