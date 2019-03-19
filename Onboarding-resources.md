@@ -18,7 +18,7 @@ Here's a bevy of links to get you started.
 - [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
 
 ## HR 
-- [Official City holiday schedule](http://www.austintexas.gov/department/official-city-holidays)
+- [Official City of Austin holiday schedule](http://www.austintexas.gov/department/official-city-holidays)
 - [HR Portal](https://hrdcfprod.coacd.org/)
 - [Employee benefits](http://www.austintexas.gov/department/active-employee-benefits/)
 - [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
@@ -39,3 +39,6 @@ Here's a bevy of links to get you started.
 - Office-location specific
 - ATD Department-Wide
 - PIO News Clips
+
+## Cameron Road
+- Printer IP address: 10.122.100.254
