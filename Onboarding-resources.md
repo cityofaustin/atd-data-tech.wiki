@@ -48,6 +48,3 @@ Here's a bevy of links to get you started.
 - Office-location specific
 - ATD Department-Wide
 - PIO News Clips
-
-## Cameron Road
-- Printer IP address: 10.122.100.254
