@@ -1,4 +1,3 @@
-# Google Drive
 We use Google Drive, Docs, Sheets, and Slides to collaborate with several other City teams as well as external partners. To use Google Drive, you will need to create an account with your `@austintexas.gov` email address:
 1. Visit [Create your Google Account](https://accounts.google.com/signup/v2/webcreateaccount?continue=https%3A%2F%2Faccounts.google.com%2FManageAccount&gmb=exp&biz=false&flowName=GlifWebSignIn&flowEntry=SignUp).
 2. Click "Use my current email address instead."
