@@ -45,3 +45,17 @@ Start docker with [docker-compose](https://docs.docker.com/compose/):
 ```
 sudo `which  docker-compose` restart
 ```
+
+## Update Docker Image on Docker Hub
+
+1. Build the new image and tag with a new version number. Suppose your image name is `atddocker/my-image`:
+
+```bash
+docker build --no-cache -t atddocker/my-image:2.0.1 .
+```
+
+2. Push to Docker Hub:
+
+```bash
+docker push atddocker/my-image
+```
