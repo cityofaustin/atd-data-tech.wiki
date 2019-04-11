@@ -58,10 +58,27 @@ Key options considerations/:
 
 ## Style Guide
  
+TODO:
 - Banner Image
 - Colors
 - Icons
 - Layout
+
+### Field Naming Conventions
+
+Follow these guidelines when naming fields:
+
+- Avoid special characters and double spaces unless absolutely necessary
+
+- Use Title Case for fields that will be exposed to end-users in the app
+
+- Use UPPERCASE_SNAKE_CASE for fields that are not exposed to the user
+
+- Use the (default) lower_case_object_name for connection fields, unless they are directly exposed to the user, in which case, use Title Case.
+
+- Field names should not be renamed in a production application without following a change management process. This is critically important if the application has been integrated with external systems.
+
+### Object Naming Conventions
 
 ## Knackpy
 [Knackpy](https://github.com/cityofaustin/knackpy) is our Python client for interacting with Knack applications. We use it to integrate Knack with other software systems.
