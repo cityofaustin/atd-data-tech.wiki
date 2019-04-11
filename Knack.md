@@ -2,54 +2,15 @@
 
 ## When to Use Knack
 
-**Is Knack the right Solution?**
-Determining if Knack is the right solution, as with any tool, is through discovery, project requirements and specifications.  It sets the expectations for the project and demands accountability.  The DATMS project lead will need to compare and contrast, and identify differences and similarities among the project requirements and Knack capabilities.  Considerations might be if there are known limitations or gaps with the Knack OOB product, and can the gaps be supplemented with further API custom development.  Management would need to weigh the options of adding more time and resources over choosing another product that might satisfy all or most requirements.  I would suggest a requirements matrix.  
-
-Other questions to ask are:
-* Is the platform of choice Customizable?  
-* Is the product of choice Expandable? 
-* Is the product of choice Supported?
-* Product Learn-ability?  How easy will it be for first time users or users with limited computer skills to complete the basic tasks?  Will there be a need for extensive training?
-* Product Memorability? When users only need to perform a monthly task, how easy with this be without needing a refresher or retraining?
-* Employee Efficiency? How quickly, and accurately, can users perform the tasks?  Too many mouse clicks, usability is not efficient as other products.
-* Product aesthetics?  The product look and feel should be pleasing and considered in the evaluation. 
-* Errors? How robust is the system in identifying and preventing errors?
-
-
 ## Minimum Project Requirements
 - Application page in the [ATD Data Inventory](https://atd.knack.com/dts#datasets)
 
 ## Best Practices
 **Project Documentation**
 
-Technical documentation for any type of technical design work, especially the app work we perform using Knack, is key to support and explain product functionality, project related information and allow for discussing all significant questions arising between stakeholders and the development team.  All technical products, whether a single page application or a large, robust application, requires some level of related documentation.  There’s several types and levels of documentation created throughout the software development life cycle:
-
-* **Planning**:  Stakeholders, UI team and dev team (for us, it may be the same person) all contribute to producing the WHAT and HOW of the system requirements.  
-* **Analysis**: Analysis documentation captures and identifies project goals and functionality, finalize the technical specifications, requirements and finding solutions to potential road blocks or issues that could be challenging. 
-* **Testing/QA**: Documentation should show to test and what to test.  Each individual test should trace back to, and satisfy, all individual requirements.  Products include Test Plans and test documentation.
-* **End User/Customer Documentation**:  This level of documentation can show class diagrams, state diagrams, sequence diagrams and code comments.  End user documentation could include:
-* **System documentation**:  Represents documents that describe the system itself and its parts. It includes requirements documents, design decisions, architecture descriptions, program source code, and help guides.
-* **Installation Guides**: Covers manuals that are mainly prepared for end-users of the product and system administrators. User documentation includes tutorials, user guides, troubleshooting manuals, installation, and reference manuals.
-* **Process documentation**: Represents all documents produced during development and maintenance that describe… well, process. The common examples of process-related documents are standards, project documentation, such as project plans, test schedules, reports, meeting notes, or even business correspondence.
-* **User Manuals**: Shows install/uninstall/maintenance procedures which may include how to use the system.
-* **Final Report**: Complete package of all reports and documentation.
-
 **Code Documentation**
 
-Keeping our code and data well organized and documented means keeping all files associated with the project organized, thus easily tracking and managing all key decisions with regard to them.  Creating a ‘ReadMe file’, which can take a variety of different forms and lengths, should describe the key code and data files of the project and how they interact. ReadMe files, which are ‘living documents’ throughout the lifecycle of the project, can include information on any user-written commands used as well as guidelines on interpretation of particular variables or processes.  Keeping this document current could make a huge difference when/if a project handoff occurs. 
-
 **Code Versioning**
-
-For collaborative work on code, we should consider using a web platform that facilitates collaborative code writing, as well as tracking versions and tasks (I think we’re currently using GitHub).  Choose a platform that can facilitate keeping track of files and information them over time.  Without version control, developers will eventually fall victim to overwriting good code or making changes to code that didn’t need changing. By not using a VCS, we are professionally negligent. 
-Key options considerations/:  
-* Open source?
-* Centralized or distributed systems?
-* Security features of the software?
-* Do multiple people have access to submit changes? 
-* Ability for tagging groups of files at any point in history so that one could return after time and the files were as they were when originally submitted to a journal for publication.  
-* Ability to add notes and conversation between multiple users on individual files and/or lines of files, making it easy to browse important information about a project.
-* Ability to visually track changes over time.  “Committed” file descriptions can be attached so there’s a record of thought process and directives.
-
 
 ### Password Control
 
