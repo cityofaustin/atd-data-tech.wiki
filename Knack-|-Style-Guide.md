@@ -3,6 +3,8 @@ TODO:
 - Colors
 - Icons
 - Layout
+- Page naming conventions
+- Page url conventions
 
 ## Field Naming Conventions
 
