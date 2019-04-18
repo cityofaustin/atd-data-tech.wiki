@@ -27,3 +27,5 @@ Follow these guidelines when naming fields:
 - In the Builder, Knack objects should be ordered alphabetically
 
 - Renaming objects should follow a change management process, however renaming objects will not break API integrations.
+
+- In the ATD Forms app, prepend objects with the acronym for the program or division that owns them and the word `PROGRAM` or `DIVISION`, e.g. HR_DIVISION_awards_and_recognition_nominations
