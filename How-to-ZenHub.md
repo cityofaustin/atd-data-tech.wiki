@@ -1,5 +1,11 @@
+# Labels
+Add labels
+[screenshot]
+⚠️ Labels are removed when issues are transferred between repos. So make sure to move an issue to the correct repo _before_ labeling up. 
+
 ## Standard DTS labels
 
+ 
 ## _Project_ labels
 Issues belonging to a particular project can be grouped with a _Project_ label. When creating a new _Project_ label, use title case, add a brief description, and use the hex code `#007089`. 
 
