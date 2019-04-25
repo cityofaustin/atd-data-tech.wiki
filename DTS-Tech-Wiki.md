@@ -1,1 +1,0 @@
-We use this wiki for documentation of our infrastructure and engineering operations.
