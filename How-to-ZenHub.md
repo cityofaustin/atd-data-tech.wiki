@@ -3,14 +3,26 @@
 
 [screenshot]
 
+All issues should have: 
+* _**Impact**_ or _**Need**_
+* _**Team**_
+* _**Type**_
+* _**Workgroup**_
+
 ⚠️ Labels are removed when issues are transferred between repos. So make sure to move an issue to the correct repo _before_ labeling up. 
 
 ## Standard DTS labels
 _**Impact**_ — How will failure to address this issue impact ATD's service delivery to residents?
-* **Severe** — Severely impacts ATD service delivery
-* **Major** — Causes a major interruption of ATD service delivery
-* **Minor** — Deteriorates ATD service delivery
-* **None** — Does not affect ATD service delivery
+* **1 Severe** — Severely impacts ATD service delivery
+* **2 Major** — Causes a major interruption of ATD service delivery
+* **3 Minor** — Deteriorates ATD service delivery
+* **4 None** — Does not affect ATD service delivery
+
+_**Need**_ — What is ?
+* **1 Severe** — Severely impacts ATD service delivery
+* **2 Major** — Causes a major interruption of ATD service delivery
+* **3 Minor** — Deteriorates ATD service delivery
+* **4 None** — Does not affect ATD service delivery
 
 _**Team**_ — Which DTS team is responsible for this issue?
 * **Apps** — Application Support team 1 open issue or pull request
