@@ -3,7 +3,46 @@
 ## When to Use Knack
 
 ## Minimum Project Requirements
-- Application page in the [ATD Data Inventory](https://atd.knack.com/dts#datasets)
+- Application page in the [ATD Applications](https://atd.knack.com/dts#applications/)
+
+### Form Fields:
+
+`Application Name`: what the name of the application is<br>
+`Application Description`: explanation of what application is<br>
+`Application Class`: what kind of application is it<br>
+> * Enterprise
+> * Device-Specific Firmware/Software
+> * ArcGIS Online Feature Service
+> * ArcGIS Online Web App
+> * Database Server
+> * Database - Other
+> * Web Application - Other
+> * Computer File
+> * Knack Application
+
+`Notes`: any important notes about the application<br>
+`Vendor`: vendor that application is made by<br>
+> * CSDC
+> * City of Austin
+> * Esri
+> * Fulcrum
+> * Gridsmart
+> * IBM
+> * KImley-Horn
+> * Knack
+> * Microsoft
+> * Motorola
+> * None
+> * Open Source
+> * Post Oak Traffic
+> * Socrata
+> * Wavetronix<br>
+
+`URL`: link to access application<br>
+`City of Austin Department Owner`: who application owner is<br>
+> * ATD
+> * CTM
+> * Other
 
 ## Best Practices
 **Project Documentation**
@@ -34,7 +73,7 @@ See [here](https://github.com/cityofaustin/transportation-data-tech/wiki/Knack-%
 
 * ATD Visitor Sign-In
 
-* Bike Share
+* ATD Forms
 
 * Data and Technology Services Portal
 
