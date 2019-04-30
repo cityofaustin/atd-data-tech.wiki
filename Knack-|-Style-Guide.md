@@ -29,3 +29,39 @@ Follow these guidelines when naming fields:
 - Renaming objects should follow a change management process, however renaming objects will not break API integrations.
 
 - In the ATD Forms app, prepend objects with the acronym for the program or division that owns them and the word `PROGRAM` or `DIVISION`, e.g. HR_DIVISION_awards_and_recognition_nominations
+
+# Colors
+## Status Colors
+
+- ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Inactive
+- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `##80d07e` - Active
+
+## Other Colors
+- ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Orange
+- ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Return to Requester
+- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `##80d07e` - Current
+- ![#4daf4a](https://placehold.it/15/4daf4a/000000?text=+) `#4daf4a` - Approved
+- ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000` - Rejected
+
+## Data Tracker Colors
+- ![#E41A1C](https://placehold.it/15/E41A1C/000000?text=+) `#E41A1C` - Need To Be Issued
+- ![#367DB7](https://placehold.it/15/367DB7/000000?text=+) `#367DB7` - Issued
+- ![#974DA2](https://placehold.it/15/974DA2/000000?text=+) `#974DA2` - Needs GIS
+- ![#4CAE49](https://placehold.it/15/4CAE49/000000?text=+) `#4CAE49` - Final Review
+- ![#ADADAD](https://placehold.it/15/ADADAD/000000?text=+) `#ADADAD` - On Hold
+- ![#777777](https://placehold.it/15/777777/000000?text=+) `#777777` - Closed
+- ![#777777](https://placehold.it/15/777777/000000?text=+) `#777777` - Cancelled
+
+## Finance and Purchasing Colors
+- ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Orange
+- ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Not Submitted
+- ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Returned
+- ![##6a6565](https://placehold.it/15/6a6565/000000?text=+) `##6a6565` - Rejected
+- ![##6a6565](https://placehold.it/15/6a6565/000000?text=+) `##6a6565` - Cancelled
+- ![#377eb8](https://placehold.it/15/377eb8/000000?text=+) `#377eb8` - Waiting for Approval
+- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Purchase Review
+- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Budget Review
+- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Purchasing
+- ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Pending Invoice
+- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Accounts Payable
+- ![#adadad](https://placehold.it/15/adadad/000000?text=+) `#adadad` - Closed
