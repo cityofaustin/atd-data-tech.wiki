@@ -13,8 +13,8 @@ With the flex notes backed up, we have agreed with business owners that we will 
 
 Flex notes can be deleted under these conditions:
 
-- The service request is closed
-- The service request is more than two months old
+- The service request is in a **Closed** status
+- The service request is **more than two months old**
 
 In the event that a user wants to view any flex notes which are no longer in the Data Tracker, we have two options:
 
