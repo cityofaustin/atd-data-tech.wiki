@@ -1,19 +1,27 @@
 ## Script Management
 
-[Data Publication Log](http://transportation.austintexas.io/publisher/)
-- The page shows the most recent status of each job with a log for the last 500 when you click on one.
+### [Data Publication Log](http://transportation.austintexas.io/publisher/) shows an active job status log.
 
-- watch job server from timing out
+It's very important that the job server keeps from timing out.
 
-knack-proxy is a flask app, link to repo. It takes 311 service request from CTM ESB. Proxy for knack api since certificates. If it goes down it will break the 311 integration with the data tracker with TMC relies on. The flask app has never had issues but sometimes the ESB to proxy integration goes down. TMC will say that they aren't getting update Service Requests in data tracker. Omar is the person to talk to if ESB is having errors.
+### [knack-proxy](https://github.com/cityofaustin/knack-proxy) is a flask app.
 
-311 -> ESB -> knack-proxy -> Knack
+This app takes 311 service requests from CTM ESB (Enterprise Service Bus). It acts as proxy for the Knack API since certificates don't work with ESB 🤷‍♂. 
 
-cctv-service is a sanic app, link to repo. 
-Since we converted it Sanic we haven't had issues with it failing. But we did with Flask and never found the root issues.
+⚠️ If it goes down it will break the 311 integration with the data tracker which our TMC (Traffic Management Center) relies on. The flask app has never had issues (_knocks on wood_) but sometimes the ESB to proxy integration goes down. CTM handles the reboot. In this case, the TMC will say that they aren't getting updated Service Requests in data tracker. Omar at CTM is the person to talk to if ESB is having errors.
+
+Data path: 311 SRs (Motorola) -> Enterprise Service Bus (CTM) -> knack-proxy (ATD) -> Knack (ATD instance)
+
+### [cctv-service](https://github.com/cityofaustin/atd-cctv-service/) is a sanic app. 
+
+Since we converted this code into an async [Sanic](https://github.com/huge-success/sanic) app we haven't had issues with it failing. But we did previously with Flask and never really got to understand the root issues.
+
 If it goes down, log into atd-data01 via ssh and restart the containerized app with `docker restart cctv-service`.
 
-If atd-data01 crashes, it would just need to be restarted insert bash command `sudo reboot`. All of the data scripts are on cron jobs and will restart at various times. The two service app in docker containers do need to be restarted manually.
+### atd-data01 is our main/production data publishing server.
+
+If atd-data01 crashes, it would just need to be restarted. Insert bash command `sudo reboot`. All of the data scripts are on cron jobs and will restart at various times. The two service app in docker containers on atd-data01 do need to be restarted manually. Those restart scripts live in their respective Github READMEs.
+
 ## Bash Commands
 
 ### Allocate Disk Space
