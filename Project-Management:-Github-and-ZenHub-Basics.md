@@ -54,7 +54,7 @@ For tasks that are ongoing such as a recurring meeting, it may help to create an
 
 Epics do not need estimates assigned to them manually. Instead, the effort is represented by the total of all the story points in the issues the epic contains. 
 
-In the end, epics can be used to group whatever makes sense for you and your collaborators. Some people prefer [issues with task lists inside them](https://github.com/cityofaustin/techstack/issues/616). That's fine as long as the issue doesn't end up needing more effort than we can represent in our [[[estimate scale]]] for a single issue.
+In the end, epics can be used to group whatever makes sense for you and your collaborators. Some people prefer [issues with task lists inside them](https://github.com/cityofaustin/techstack/issues/616). That's fine as long as the issue doesn't end up needing more effort than we can represent in our [estimate scale](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Github-and-ZenHub-Basics#estimates) for a single issue.
 
 ## Labels
 
