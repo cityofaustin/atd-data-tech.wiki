@@ -58,7 +58,7 @@ In the end, epics can be used to group whatever makes sense for you and your col
 
 ## Labels
 
-You can apply labels when you're looking at an individual issue by clicking the "Labels" link on the righthand side. You can also add labels in bulk from the *Issues* page or [our ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). We have a [[[ standard list of labels ]]] that we add to each repo when it's [[[ created]]]. 
+You can apply labels when you're looking at an individual issue by clicking the "Labels" link on the righthand side. You can also add labels in bulk from the *Issues* page or [our ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). We have a [standard list of labels](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Standard-Github-Labels) that we add to each repo when it's [created](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Creating-a-Repository). 
 
 You don't need to add all the labels to an issue as soon as you make it — sometimes it's helpful just to make sure you're getting tasks or requests into issues quickly, such as during a meeting with stakeholders. But before issues are moved from the _New Issues_ pipeline _Backlog_ they should have the following labels: 
 
