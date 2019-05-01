@@ -8,9 +8,8 @@
     * [Functionality Guide](./Knack%3A-Functionality-Guide)
     * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
-  * PostgREST
+  * [PostgREST](./PostgREST)
     * [Jobs API](./PostgREST%3A-Jobs-API)
-    * [Overview](./PostgREST%3A-Overview)
   * Project Management
     * [Creating a Repository](./Project-Management%3A-Creating-a-Repository)
     * [Github and ZenHub Basics](./Project-Management%3A-Github-and-ZenHub-Basics)
