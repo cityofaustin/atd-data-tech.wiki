@@ -10,7 +10,7 @@ Github Wiki can be a great tool for documentation. You can edit pages in the Git
 
 When you start churning out Github Wiki pages as Markdown files, you quickly run into the 15 page display limit that Github's wiki sidebar has as a default.
 
-![Screen Shot 2019-05-01 at 10.10.02 AM](./images/Screen Shot 2019-05-01 at 10.10.02 AM.png)
+![Screen Shot 2019-05-01 at 10.10.02 AM](/images/too_many_pages.png)
 
 The goal of this tutorial is to fix this problem by adding a custom sidebar. We're going to use Javascript & our command line to achieve this.
 
@@ -38,13 +38,13 @@ npm install github-wiki-sidebar -g
 
 Once the package is finished, it should look something like this:
 
-![Screen Shot 2019-05-01 at 10.19.36 AM](./images/Screen Shot 2019-05-01 at 10.19.36 AM.png)
+![Screen Shot 2019-05-01 at 10.19.36 AM](/images/complete_install.png)
 
-Step 2
+## Step 2: Clone your wiki locally
 
-Now you need to bring the files of your wiki that lives in GitHub onto your local machine. We call this cloning the wiki as a local repository. At the bottom right corner of the page under the sidebar, you can find this copy/paste widget.
+Now you need to bring the Markdown files that make up your your in GitHub onto your local machine. We call this cloning the wiki as a local repository. At the bottom right corner of the page under the sidebar, you can find this copy/paste widget.
 
-![Screen Shot 2019-05-01 at 10.05.53 AM](./images/Screen%20Shot%202019-05-01%20at%2010.05.53%20AM.png)
+![Screen Shot 2019-05-01 at 10.05.53 AM](/images/clone_local_wiki.png)
 
 Copy that code and paste it into your command line and use it with the `git clone` command, like so:
 
@@ -54,7 +54,7 @@ git clone https://github.com/cityofaustin/atd-data-tech.wiki.git
 
 Then press enter. This will bring down the current state of the wiki from GitHub to your local file system.
 
-![Screen Shot 2019-05-01 at 10.27.35 AM](./images/Screen Shot 2019-05-01 at 10.27.35 AM.png)
+![Screen Shot 2019-05-01 at 10.27.35 AM](/images/clone_complete.png)
 
 Now you need to "change directories" to be inside the folder you just downloaded. We use the `cd` command for this where the argument is the name of your folder. In our case, its `atd-data-tech.wiki`
 
@@ -64,8 +64,20 @@ cd atd-data-tech.wiki
 
 Now if you simply type `ls` in the command line, you should see a listing of all the files that make up your wiki:
 
-![Screen Shot 2019-05-01 at 10.31.32 AM](./images/Screen Shot 2019-05-01 at 10.31.32 AM.png)
+![Screen Shot 2019-05-01 at 10.31.32 AM](/images/ls_wiki.png)
 
-Step 3
+## Step 3: Run the CLI program
 
-Ok, so we have GitHub-wiki-sidebar installed and we also have the wiki files downloaded locally. Now we can run the sidebar generating program locally. All you have to do is run `github-wiki-sidebar --git-push`. This starts a
+Ok, so we have github-wiki-sidebar installed and we also have the wiki files downloaded locally. Now we can run the sidebar generating program locally. All you have to do is run `github-wiki-sidebar --git-push`.
+
+This starts a set of prompts that gives you options about:
+
+- what category seperator to use (default is `:`)
+- what format to use for page links
+- what template to use for the `_Sidebar.md` file that the CLI generates.
+- which pages to exclude
+- how to order pages
+
+For most of these, I just use the default by pressing my `Enter` key.
+
+Once the job is complete, the new Sidebar code should be pushed back to Github Wikis and you earned yourself a taco 🌮.
