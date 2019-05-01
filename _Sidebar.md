@@ -1,6 +1,8 @@
   * [Data and Technology Services Tech Wiki](./Data-and-Technology-Services-Tech-Wiki)
   * [Docker](./Docker)
   * [Dockless Mobility](./Dockless-Mobility)
+  * Github
+    * [Custom wiki sidebar](./Github%3A-Custom-wiki-sidebar)
   * [Google account setup](./Google-account-setup)
   * [Hardware configuration](./Hardware-configuration)
   * Knack
