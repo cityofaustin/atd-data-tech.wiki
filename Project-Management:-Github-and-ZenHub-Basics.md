@@ -75,7 +75,7 @@ Issues belonging to a particular project should be grouped with a _Project_ labe
 
 ![Screenshot of UI on the repo labels page where a new Project label is being added with the hex code #007089](https://github.com/cityofaustin/atd-data-tech/blob/master/images/Create-project-Github-label.png?raw=true?raw=true)
 
-If a project spans multiple repos — for example a Knack application with a React frontend — create the labels in each repo and make sure they are exactly the same. Adding a label to an issue from the Zenhub board will creat that label in that repo if it does not exist there already. 
+If a project spans multiple repos — for example a Knack application with a React frontend — create the labels in each repo and make sure they are exactly the same. Adding a label to an issue from the Zenhub board will create that label in that repo if it does not exist there already. 
 
 ### Bulk editing issues
 _TO DO: Explain how to do stuff from the *Issues* page or [our ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board)._ 
