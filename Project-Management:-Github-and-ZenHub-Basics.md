@@ -25,6 +25,7 @@ You can see a full list of our repos [here](https://github.com/orgs/cityofaustin
 ## Issues
 
 Tracking our work in issues not only helps us stay organized, it gives us data on where we're spending our time. To create an issue, click the green "New issue" button in the upper right on the _Issues_ page or our [Zenhub board](https://github.com/cityofaustin/atd-data-tech/blob/master/.github/settings.yml#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). 
+![Screenshot of the Issues page with the "New issue" button circled. ](https://github.com/cityofaustin/atd-data-tech/blob/master/images/Create-new-issue.png?raw=true)
 
 #### Assignees
 
