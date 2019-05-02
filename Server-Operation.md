@@ -69,8 +69,3 @@ connect to instance
 ssh -i "<rse_key_filename>"  ec2-user@<server_ip>
 ```
 
-### CiscoAnyConnectVPN:
-
-`162.89.0.30/Telework`
-
-
