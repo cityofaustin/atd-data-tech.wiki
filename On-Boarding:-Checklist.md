@@ -1,8 +1,9 @@
 ## Accounts
-|Todo|Note|
+
+|Todo|How|
 |---|---|
-| Network account request | Use [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
-| Phone request | Use [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
+| Network account request | [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
+| Phone request | [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
 | DTS Email Group | CTM Helpdesk Ticket |
 | 1Password | DTS Admin |
 | Slack | DTS Admin |
