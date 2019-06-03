@@ -1,12 +1,13 @@
 ## Accounts
-- [ ] Network account request
-- [ ] Phone request
-- [ ] DTS Email Group
-- [ ] 1Password
-- [ ] Slack
-- [ ] Google Drive
-- [ ] Github Team
-- [ ] DTS Email Group
+|Todo|Note|
+|---|---|
+| Network account request | Use [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
+| Phone request | Use [CTM New Employee Request Form](https://apps.austintexas.gov/helpdesk/newemployee/index.cfm)|
+| DTS Email Group | CTM Helpdesk Ticket |
+| 1Password | DTS Admin |
+| Slack | DTS Admin |
+| Google Drive | DTS Admin|
+| Github Team | DTS Admin|
 
 ## Software
 - [ ] VPN Client
