@@ -8,12 +8,12 @@
 - [ ] Github Team
 - [ ] DTS Email Group
 
-### Software
+## Software
 - [ ] VPN Client
 - [ ] Zenhub Extension
 - [ ] Docking station drive
 
-### Hardware
+## Hardware
 - [ ] Computer
 - [ ] Monitors
 - [ ] Docking station
@@ -21,3 +21,15 @@
 - [ ] Power supply
 - [ ] Keyboard
 - [ ] Mouse
+
+## First Day
+- [ ] Tour
+- [ ] Introductions
+- [ ] Team Orientation Presentation
+
+## Misc
+- [ ] Calendar - Monthly Team Meeting
+- [ ] Calendar - Supervisor 1:1 
+- [ ] Telecommute Approval
+- [ ] Website Bio
+
