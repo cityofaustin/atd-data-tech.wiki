@@ -10,6 +10,9 @@
     * [Functionality Guide](./Knack%3A-Functionality-Guide)
     * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
+  * On Boarding
+    * [Checklist](./On-Boarding%3A-Checklist)
+    * [Intro](./On-Boarding%3A-Intro)
   * [PostgREST](./PostgREST)
     * [Jobs API](./PostgREST%3A-Jobs-API)
   * Project Management
