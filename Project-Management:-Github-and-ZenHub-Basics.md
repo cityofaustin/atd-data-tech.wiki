@@ -64,9 +64,10 @@ You can apply labels when you're looking at an individual issue by clicking the 
 You don't need to add all the labels to an issue as soon as you make it — sometimes it's helpful just to make sure you're getting tasks or requests into issues quickly, such as during a meeting with stakeholders. But before issues are moved from the _New Issues_ pipeline _Backlog_ they should have the following labels: 
 
 - _**Impact**_ or _**Need**_ - to designate priority; _Need_ referring to features or enhancements while _Impact_ applies more to bugs 
-- Only one _**Team**_ -  Even when teams are working on the same thing, there should be separate issues for each that speak specifically to the work _they_ will do so. This allows them to be estimated independently and allows for the use of [dependencies](https://help.zenhub.com/support/solutions/articles/43000010349-create-github-issue-dependencies). For example, an issue for "Gather requirements for location lookup" for the PM team and "Implement location look up" for the Apps team instead of "Location lookup" assigned to both teams. The exception to this rule is a meeting — _Type: Meeting_ — where both teams will contribute the same amount of time/effort, or epics, which we don't assign estimates. 
 - _**Type**_ - The type of request or task 
-- _**Workgroup**_ — the customer we're serving 
+- _**Workgroup**_ — the customer we're serving; `Workgroup: DTS` for internal work
+- _**Service**_ -  The service category the work falls into
+
 
 ⚠️ Labels are removed when issues are transferred between repos. So make sure to move an issue to the correct repo _before_ labeling up. 
 
