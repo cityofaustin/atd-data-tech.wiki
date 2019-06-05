@@ -14,4 +14,4 @@ Employees should not use personal Google accounts for City work since all City-r
 All of your documents should be saved within a folder owned by a shared resource account. For example, our main DTS Drive is owned by ATDDataTechnologyServices@austintexas.gov and we give everyone on our team access to the top-level folder. This means that we can all search and access each other's files, even if someone is out of office or leaves the team. 
 
 ## Sensitive information
-Under no circumstances should sensitive information be stored in Google Drive. This includes data ([CJIS](https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center) and [HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html)) data.
+Under no circumstances should sensitive information be stored in Google Drive. This includes [CJIS](https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center) and [HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) data.
