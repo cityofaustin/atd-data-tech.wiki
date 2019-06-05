@@ -6,3 +6,9 @@ We use Google Drive, Docs, Sheets, and Slides to collaborate with several other 
 
 3. Enter your `@austintexas.gov` email address. 
 4. Check your email, including your junk/spam folder, and confirm your account.
+
+### Important:
+There are several issues you should be very mindful of when using Google for your work as a City employee. Since CTM does not have an enterprise Google subscription, we need to follow the procedures below for account creation and file storage. 
+
+ all stuff should be saved into a drive that's owned by a resource account. This ensures that we can fulfill PIRs, follow records-retention policies, and retain access to employees' work if they leave the City.
+* All work-related email correspondence should reside in Office 365 so that we can  
