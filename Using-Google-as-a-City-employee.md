@@ -1,4 +1,7 @@
-We use Google Drive, Docs, Sheets, and Slides to collaborate with several other City teams as well as external partners. To use Google Drive, you will need to create an account with your `@austintexas.gov` email address:
+We love Google Drive, Docs, Sheets, and Slides for collaborative document editing and management. Since CTM does not have an enterprise Google subscription, it is important that we follow the procedures below for account creation and file storage. Using Google within these parameters ensures that we can fulfill PIRs, follow records-retention policies, and maintain access to employees' work when they leave the City.
+
+## Account creation 
+Employees should not use personal Google accounts for City work since all City-related email correspondence must reside in Office 365. So you will need to create a Google account with your `@austintexas.gov` email address that is not attached to a Gmail account:
 1. Visit [Create your Google Account](https://accounts.google.com/signup/v2/webcreateaccount?continue=https%3A%2F%2Faccounts.google.com%2FManageAccount&gmb=exp&biz=false&flowName=GlifWebSignIn&flowEntry=SignUp).
 2. Click "Use my current email address instead."
 
@@ -7,8 +10,8 @@ We use Google Drive, Docs, Sheets, and Slides to collaborate with several other 
 3. Enter your `@austintexas.gov` email address. 
 4. Check your email, including your junk/spam folder, and confirm your account.
 
-### Important:
-There are several issues you should be very mindful of when using Google for your work as a City employee. Since CTM does not have an enterprise Google subscription, we need to follow the procedures below for account creation and file storage. 
+## File storage
+All of your documents should be saved within a folder owned by a shared resource account. For example, our main DTS Drive is owned by ATDDataTechnologyServices@austintexas.gov and we give everyone on our team access to the top-level folder. This means that we can all search and access each other's files, even if someone is out of office or leaves the team. 
 
- all stuff should be saved into a drive that's owned by a resource account. This ensures that we can fulfill PIRs, follow records-retention policies, and retain access to employees' work if they leave the City.
-* All work-related email correspondence should reside in Office 365 so that we can  
+## Sensitive information
+Under no circumstances should sensitive information be stored in Google Drive. This includes data ([CJIS](https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center) and [HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html)) data.
