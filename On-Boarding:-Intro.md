@@ -10,6 +10,7 @@ Here's a bevy of links to get you started.
 
 ## City of Austin
 - [GIS Community site](https://austingis.bloomfire.com)
+- [Open Data Community site](https://opendata.bloomfire.com)
 - [Strategic Direction 2023](https://austinstrategicplan.bloomfire.com/posts/3301043-austin-strategic-direction-2023-final)
 - [Digital Services Style Guide](https://cityofaustin.github.io/digital-services-style-guide/introduction/) - City's style guide for writing for residents
 
@@ -21,7 +22,7 @@ Here's a bevy of links to get you started.
 
 ## Tools
 - [1Password](http://1password.com)
-- [City of Austin Slack](https://austininnovation.slack.com/signup)— our channel is #atd-data-tec
+- [City of Austin Slack](https://austininnovation.slack.com/signup)— our channel is #atd-data-tech
 
 ## Google Drive - [ATD DTS Drive](https://drive.google.com/drive/folders/1fNmU-czryk5wJsn1gmb4WYUJJdut8Me7)
 We use Google Drive, Docs, Sheets, and Slides to collaborate with several other City teams as well as external partners. 
