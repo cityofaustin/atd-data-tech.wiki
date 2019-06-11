@@ -52,9 +52,10 @@ If you use your personal computer for work at the any CoA office be advised that
 - Telework documents
     - [Telework checklist](https://github.com/cityofaustin/atd-data-tech/wiki/On-Boarding%3A-Intro/files/telework_checklist.pdf)
     - [Telework Request Form](https://github.com/cityofaustin/atd-data-tech/wiki/On-Boarding%3A-Intro/files/Telework_Request_Form_fillable.pdf)
-## Training
-[E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
-[Workplace Harassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
+
+**Training**
+- [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
+- [Workplace Harassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 
 ## VPN & Remote Access
 - CiscoAnyConnectVPN is the client we use to VPN onto the City network.
