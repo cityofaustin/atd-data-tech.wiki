@@ -1,11 +1,11 @@
-### ​Welcome to the Data and Technology Services team! 👋
+### ​Welcome to the Data & Technology Services team! 👋
 ---
 Here's a bevy of links to get you started.​
 
-## Data and Technology Services
+## Data & Technology Services
 - [Data and Performance Hub](http://transportation.austintexas.io/) — Public-facing content, applications, and data
 - [DTS Portal](http://atd.knack.com/dts) — Service Requests, Data Inventory, Technician Equipment Tracker
-- [Data & Tech Services ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board?repos=138333607) — Project management tool; see our guide at [How-to Zenhub](https://github.com/cityofaustin/atd-data-tech/wiki/How-to-ZenHub)
+- [Data & Technology Services ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board?repos=138333607) — Project management tool; see our guide at [How-to Zenhub](https://github.com/cityofaustin/atd-data-tech/wiki/How-to-ZenHub)
 - [DTS Technical Wiki](https://github.com/cityofaustin/transportation-data-tech/wiki/)
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 - [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: Go > Connect to Server then type "smb://coacd.org/dfs/ATD" in the Server Address field
