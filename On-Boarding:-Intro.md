@@ -48,6 +48,7 @@ If you use your personal computer for work at the any CoA office be advised that
 - [Online Earnings Statement](https://www.ci.austin.tx.us/eaccess/default.cfm)
 - [Healthy Connections](http://cityspace.ci.austin.tx.us/services/healthyconnections)
 - [eTimesheets](https://pwdweb.austintexas.gov/timesheet/pwd.cfm)
+  - During your first two weeks you'll have to fill out a paper timesheet. Make sure to request a blank paper timesheet from your supervisor by Day 3.
 - [Mileage reimbursement templates](https://cityofaustin.sharepoint.com/:b:/r/sites/ATD/DTS/Shared%20Documents/Admin/MileageReport_TEMPLATE_FY19_fillable.pdf?csf=1)
 - Telework documents
     - [Telework checklist](https://github.com/cityofaustin/atd-data-tech/wiki/On-Boarding%3A-Intro/files/telework_checklist.pdf)
