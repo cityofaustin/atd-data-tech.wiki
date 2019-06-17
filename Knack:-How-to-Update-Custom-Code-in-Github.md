@@ -1,9 +1,11 @@
-# How Update Knack Custom Code Github Repository
-
 1. From the Knack builder, copy the contents of the JS or CSS file that you have modified.
 
-2. Go to Knack code repo and navigate to the file that you need to update:
-https://github.com/cityofaustin/transportation-knack-code
+2. Navigate to the Github repo where you app's code is maintained. E.g.,
+- [Data Tracker](https://github.com/cityofaustin/atd-knack-data-tracker)
+- [Street Banners](https://github.com/cityofaustin/atd-knack-street-banner)
+- [Finance & Purchasing](https://github.com/cityofaustin/atd-knack-finance-purchasing)
+- [Forms](https://github.com/cityofaustin/atd-knack-forms)
+- [Visitor Log](https://github.com/cityofaustin/atd-knack-visitor-log)
 
 3. Click on the **pencil** icon at the top right of the page.
 
