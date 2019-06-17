@@ -12,8 +12,10 @@
   * On Boarding
     * [Checklist](./On-Boarding%3A-Checklist)
     * [Intro](./On-Boarding%3A-Intro)
-  * [PostgREST](./PostgREST)
+  * PostgREST
+    * [About](./PostgREST%3A-About)
     * [Jobs API](./PostgREST%3A-Jobs-API)
+    * [Pypgrest (Python Client)](./PostgREST%3A-Pypgrest-(Python-Client))
   * Project Management
     * [Creating a Repository](./Project-Management%3A-Creating-a-Repository)
     * [Github and ZenHub Basics](./Project-Management%3A-Github-and-ZenHub-Basics)
