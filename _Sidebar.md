@@ -6,6 +6,7 @@
   * Knack
     * [Application Overview](./Knack%3A-Application-Overview)
     * [Functionality Guide](./Knack%3A-Functionality-Guide)
+    * [How to Update Custom Code in Github](./Knack%3A-How-to-Update-Custom-Code-in-Github)
     * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
   * On Boarding
