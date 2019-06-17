@@ -1,6 +1,6 @@
 # How to create a custom wiki sidebar
 
-*Go to [Step 3](#step-3-run-the-cli-program) if you've done this before and just need to re-build the sidebar.*
+*Go to [Step #3](#step-3-run-the-cli-program) if you've done this before and just need to re-build the sidebar.*
 
 The use of an "intranet" in government enables the creation of silos. It provides a "safe" place to accumulate hard to access information. We need intranets for some sensitive information. But in general, most content on government intranets is already public information. For our team, we'd prefer to default towards making our technical documentation available to the global web so its easier for us to find and maintain.
 
