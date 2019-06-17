@@ -85,3 +85,22 @@ This starts a set of prompts that gives you options about:
 For most of these, I just use the default by pressing my `Enter` key.
 
 Once the job is complete, the new Sidebar code should be pushed back to Github Wikis and you earned yourself a taco 🌮.
+
+
+## Step 4: If You Want to Update the Sidebar Gain
+
+So, you've made another change to re-generate the sidebar.
+
+1. Navigate to the `atd-data-tech.wiki` directory on your file system.
+
+2. Pull down the latest version of the wiki"
+
+```bash
+git pull
+```
+
+3. Generate the new sidebar and push back to Github:
+
+```bash
+github-wiki-sidebar --git-push
+```
