@@ -10,6 +10,7 @@ Here's a bevy of links to get you started.​
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 - [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: Go > Connect to Server then type "smb://coacd.org/dfs/ATD" in the Server Address field
 - [Document templates](https://drive.google.com/open?id=1Txqc8xGkwa3h9lrRoXGzGjLlVo0S8DA6)
+- [Private Wiki page](https://github.com/orgs/cityofaustin/teams/transportation/discussions/4) - This page is for onboarding info that shouldn't be open to the public web.
 
 📝 📚 DTS document storage and collaboration guidelines
 ​To prevent the proliferation of different versions of multi-editor documents, all collaborative documents are stored on the cloud:
