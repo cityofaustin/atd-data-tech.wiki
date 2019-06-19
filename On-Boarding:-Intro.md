@@ -7,7 +7,7 @@ Here's a bevy of links to get you started.​
 - [DTS Portal](http://atd.knack.com/dts) — Service Requests, Data Inventory, Technician Equipment Tracker
 - [Data & Technology Services ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board?repos=138333607) — Project management tool; see our guide at [How-to Zenhub](https://github.com/cityofaustin/atd-data-tech/wiki/How-to-ZenHub)
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
-- [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: Go > Connect to Server then type "smb://coacd.org/dfs/ATD" in the Server Address field
+- [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
 - [Document templates](https://drive.google.com/open?id=1Txqc8xGkwa3h9lrRoXGzGjLlVo0S8DA6)
 - [Private Wiki page](https://github.com/orgs/cityofaustin/teams/transportation/discussions/4) - This page is for onboarding info that shouldn't be open to the public web.
 
