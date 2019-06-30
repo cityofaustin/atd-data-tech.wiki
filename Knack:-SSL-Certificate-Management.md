@@ -20,4 +20,4 @@ This will guide you through creating a new self-signed X.509 certificate which c
 
 3. Click the **Generate Self-Signed Certs**
 
-4. Private Key and X.509 cert
+4. Store the Private Key and X.509 cert in 1Password, following the conventions in the existing 1Password entry.
