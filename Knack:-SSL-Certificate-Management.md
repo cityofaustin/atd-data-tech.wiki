@@ -25,3 +25,5 @@ You may also be interested in our [wiki page](https://github.com/cityofaustin/at
 3. Click the **Generate Self-Signed Certs**
 
 4. Store the Private Key and X.509 cert in 1Password, following the conventions in the existing 1Password entry.
+
+5. Coordinate with CTM to update our certs. Set a calendar reminder to update the certificates again before they expire!
