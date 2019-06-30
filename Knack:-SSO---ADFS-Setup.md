@@ -5,7 +5,7 @@ https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
 
 2. You will need to locate our self-signed SSL (X.509) certificate for your app. It is stored in 1Password as **Self-Signed x509 SSL Certificates for SAML/ADFS**. Once you've located the certificate, you can continue to Step 
 
-If you need to generate a new certificate (because the current cert has expired, for example), see our [wiki entry](https://github.com/cityofaustin/atd-data-tech/wiki/Knack:-SSL-Certificate-Management) for instructions.
+     If you need to generate a new certificate (because the current cert has expired, for example), see our [wiki entry](https://github.com/cityofaustin/atd-data-tech/wiki/Knack:-SSL-Certificate-Management) for instructions.
 
 3. Now you’ll configure the authentication provider in your knack app. Open the Knack builder and navigate to the login page where you want to add ADFS. Click on the Login Form to bring up the editing interface.
 
