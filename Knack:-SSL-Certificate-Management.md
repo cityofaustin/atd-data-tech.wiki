@@ -1,7 +1,10 @@
+This will guide you through creating a new self-signed X.509 certificate which can be installed in Knack applications (or elsewhere) for SSL authentication.
 
-If you need to generate a new certificate (because the current cert has expired, for example), here's how:
+1. Before you begin, make sure you have looked at our existing SSL certificate in 1Password. It's saved as **Self-Signed x509 SSL Certificates for SAML/ADFS**. The expiration date is noted there as well.
 
-1. Visit the [SAML Developer Tools website](https://www.samltool.com/self_signed_certs.php)
+     If you need to generate a new certificate (because the current cert has expired, for example), continue.
+
+2. Visit the [SAML Developer Tools website](https://www.samltool.com/self_signed_certs.php)
 
 2. Complete the certificate form fields as follows:
 
