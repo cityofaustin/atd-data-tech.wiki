@@ -3,9 +3,25 @@ Knack supports Active Directory Single Sign On (SSO). Here's how to set it up.
 1. As a first step, open a help desk ticket and let them know you’d like to configure ADFS for one of your applications. They will need to provide you with their ADFS metadata, which contains configuration data for completing the setup. At time of writing, that data was available here:
 https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
 
-2. You will need to generate a self-signed private encryption key and public encryption certificate for your app. There are a lot of tools that do this, for example: https://www.samltool.com/self_signed_certs.php
+2. You will need to locate our self-signed SSL (X.509) certificate for your app. It is stored in 1Password as **Self-Signed x509 SSL Certificates for SAML/ADFS**. Once you've located the certificate, you can continue to Step 3. 
 
-    Store copies of your private key and x509 cert. Do **NOT** share the private key with anyone!
+If you need to generate a new certificate (because the current cert has expired, for example), here's how:
+
+1. Visit the [SAML Developer Tools website](https://www.samltool.com/self_signed_certs.php)
+
+2. Complete the certificate form fields as follows:
+
+Common Name: austintexas.gov
+Organization: City of Austin
+Organization Unit: Austin Transportation
+State: Texas
+Country: us
+Valid From: June 30, 2019
+Valid To: June 29, 2020
+Issuer: austintexas.gov, City of Austin
+Serial Number: 0 (0x0)what claim instead of windowsaccountname
+
+private encryption key and public encryption certificate for your app. 
 
 3. Now you’ll configure the authentication provider in your knack app. Open the Knack builder and navigate to the login page where you want to add ADFS. Click on the Login Form to bring up the editing interface.
 
