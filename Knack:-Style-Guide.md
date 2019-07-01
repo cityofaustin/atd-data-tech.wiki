@@ -34,12 +34,12 @@ Follow these guidelines when naming fields:
 ## Status Colors
 
 - ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Inactive
-- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `##80d07e` - Active
+- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `#80d07e` - Active
 
 ## Other Colors
 - ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Orange
 - ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Return to Requester
-- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `##80d07e` - Current
+- ![#80d07e](https://placehold.it/15/80d07e/000000?text=+) `#80d07e` - Current
 - ![#4daf4a](https://placehold.it/15/4daf4a/000000?text=+) `#4daf4a` - Approved
 - ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000` - Rejected
 
