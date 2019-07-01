@@ -15,7 +15,7 @@ https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
 
 **Provider Entry Point**: Use the “EndpointReference” field in the CTM-provided metadata. Currently it is: `https://sts.austintexas.gov/adfs/ls/`
 
-**Issuer**: Use the “xmlns” value from the EntityDescriptor in the metadata. Currently it is: urn:oasis:names:tc:SAML:2.0:metadata
+**Issuer**: This needs to uniquely and globally identify your app, so use the base URL for your app. E.g.; `atd.knack.com/your-app-name`.
 
 **Identity Provider's certificate**: Find the provider certificate in the metadata under the Signature tag, then the KeyInfo tag, then the X509Certificate tag. You will need to copy the text from the certificate and paste it into the Knack field. Note that you will also need to prepend `-----BEGIN CERTIFICATE-----` and append `-----END CERTIFICATE-----` to the data you paste in the certificate field.
 
