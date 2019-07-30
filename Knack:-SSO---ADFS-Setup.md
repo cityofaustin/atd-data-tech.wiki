@@ -13,7 +13,7 @@ https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
 
 **Provider type**: SAML 1.1 or 2.0
 
-**Provider Entry Point**: Use the “EndpointReference” field in the CTM-provided metadata. Currently it is: `https://sts.austintexas.gov/adfs/ls/`
+**Provider Entry Point**: Use the “EndpointReference” field in the CTM-provided metadata. Currently it is: `https://login.microsoftonline.com/5c5e19f6-a6ab-4b45-b1d0-be4608a9a67f/saml2`
 
 **Issuer**: This needs to uniquely and globally identify your app, so use the base URL for your app. E.g.; `atd.knack.com/your-app-name`.
 
