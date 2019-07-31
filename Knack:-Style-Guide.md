@@ -63,5 +63,5 @@ Follow these guidelines when naming fields:
 - ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Budget Review `fa fa-money`
 - ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Purchasing `fa fa-gears`
 - ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Pending Invoice `fa fa-clock-o`
-- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Accounts Payable ``fa fa-credit-card`
+- ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Accounts Payable `fa fa-credit-card`
 - ![#adadad](https://placehold.it/15/adadad/000000?text=+) `#adadad` - Closed `fa fa-check-circle`
