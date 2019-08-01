@@ -65,3 +65,8 @@ Follow these guidelines when naming fields:
 - ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Pending Invoice `fa fa-clock-o`
 - ![#41ae76](https://placehold.it/15/41ae76/000000?text=+) `#41ae76` - Processing | Accounts Payable `fa fa-credit-card`
 - ![#adadad](https://placehold.it/15/adadad/000000?text=+) `#adadad` - Closed `fa fa-check-circle`
+
+## Service Request Colors
+- ![#cd7070](https://placehold.it/15/cd7070/000000?text=+) `#cd7070` - New
+- ![#5c68ff](https://placehold.it/15/5c68ff/000000?text=+) `#5c68ff` - In Progress
+- ![#67b36a](https://placehold.it/15/67b36a/000000?text=+) `#67b36a` - Repairs Completed
