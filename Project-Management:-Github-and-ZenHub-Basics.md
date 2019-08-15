@@ -73,7 +73,7 @@ You don't need to add all the labels to an issue as soon as you make it — some
 
 #### _Project_ labels
 
-Issues belonging to a particular project should be grouped with a _Project_ label so they can be easily filtered out for planning and reporting. When creating a new _Project_ label, use title case, add a brief description, and use the hex code `#007089`. 
+Issues belonging to a particular project should be grouped with a _Project_ label so they can be easily filtered out for planning and reporting. When creating a new _Project_ label, use title case, add a brief description, and use the hex code `#86B1C6`. 
 
 ![Screenshot of UI on the repo labels page where a new Project label is being added with the hex code #007089](https://github.com/cityofaustin/atd-data-tech/blob/master/images/Create-project-Github-label.png?raw=true?raw=true)
 
