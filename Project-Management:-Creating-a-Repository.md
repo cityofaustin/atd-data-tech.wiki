@@ -2,7 +2,7 @@
 
 If you are starting a new (non-Amanda, non-geospatial) application:
 
-1. [Create a new repository in the City of Austin organization](https://github.com/organizations/cityofaustin/repositories/new). Follow [our naming conventions](#naming-conventions), include a description, and initialize the repository with a README. 
+1. [Create a new repository in the City of Austin organization](https://github.com/organizations/cityofaustin/repositories/new). Click check box `Initialize this repository with a README`. Follow [our naming conventions](#naming-conventions), include a description, and initialize the repository with a README. 
 2. Click the green "Add repository" button from [our team's repository page](https://github.com/orgs/cityofaustin/teams/transportation/repositories) and add the repository you just created. 
 3. Fill out that README with a basic description of the application. If it is a Knack app, use [this template](https://github.com/cityofaustin/atd-data-tech/issues/14) as a starting point.   
 4. Give the Settings app access to the repository on the _[City of Austin installed Github Apps](https://github.com/organizations/cityofaustin/settings/installations/860529)_ page. 
