@@ -11,7 +11,7 @@ If you are starting a new (non-Amanda, non-geospatial) application:
 7. Navigate to the `.github` directory from the root repository page, `https://github.com/cityofaustin/`[new-repo-name]`. 
 8. Click the "Create new file" button on the upper right and name it `settings.yml`. 
 9. Copy the [standard DTS labels YAML file](https://github.com/cityofaustin/atd-data-tech/blob/master/.github/settings.yml) and paste it into your new `settings.yml`. You'll see that the new repo now has all the labels you'll need to start. 
-10. Go to `https://github.com/cityofaustin/`[new-repo-name]`/settings/collaboration` and add the `Transportation` team as `Admin`.
+10. Go to `https://github.com/cityofaustin/`[new-repo-name]`/settings/Collaborators & teams` and add the `Transportation` team as `Admin`.
 
 #### Naming conventions
 - Applications built specifically for Austin Transportation Department have `atd-` prepended to the repository name 
