@@ -34,7 +34,7 @@ If you use your personal computer for work at the any CoA office be advised that
 ## Austin Transportation
 
 - [Public website](http://www.austintexas.gov/department/transportation)
-- [ATD Github teams](https://github.com/orgs/cityofaustin/teams/austin-transportation)
+- [ATD Github teams](https://github.com/orgs/cityofaustin/teams/transportation)
 - [Department intranet](https://cityofaustin.sharepoint.com/sites/ATD/default.aspx)
 
 ## City of Austin
