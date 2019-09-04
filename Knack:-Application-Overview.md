@@ -52,8 +52,15 @@
 **Code Versioning**
 
 **Data Retention Policies**  
-As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#data-retention-backups-and-restore-options ), for customers with a Plus plan, record versions are retained for 3 months.
+As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#data-retention-policies), for customers with a Plus plan, record versions are retained for 3 months.
 
+
+**Backups**  
+*Database records - retained for 7 days and backed up at 3am.
+*App Structure - retained for 7 days and backed up at 2 am and 2pm.  
+[More Information](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#backups). 
+
+ 
 ### Password Control
 
 - Knack custom password settings
