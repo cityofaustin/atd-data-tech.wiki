@@ -56,8 +56,8 @@ As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack
 
 
 **Backups**  
-> *Database records - retained for 7 days and backed up at 3am.  
-> *App Structure - retained for 7 days and backed up at 2 am and 2pm.  
+> * Database records - retained for 7 days and backed up at 3am.  
+> * App Structure - retained for 7 days and backed up at 2 am and 2pm.  
 [More Information](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#backups). 
 
  
