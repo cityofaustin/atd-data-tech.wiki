@@ -61,7 +61,7 @@ As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack
 [More Information](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#backups). 
 
 **Attachment Size**  
-Files larger than 10 MB cannot be attached. If there is a need to attach a file larger than 10 MB, please contact the administrator for assistance. 
+Files larger than 10 MB cannot be attached to a record. If there is a need to attach a file larger than 10 MB, please contact the administrator for assistance. 
 
 ### Password Control
 
