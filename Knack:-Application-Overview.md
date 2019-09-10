@@ -60,7 +60,9 @@ As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack
 > * App Structure - retained for 7 days and backed up at 2 am and 2pm.  
 [More Information](https://support.knack.com/hc/en-us/articles/225973788-About-Knack-Accounts#backups). 
 
- 
+**Attachment Size**  
+Files larger than 10 MB cannot be attached. If there is a need to attach a file larger than 10 MB, please contact the administrator for assistance. 
+
 ### Password Control
 
 - Knack custom password settings
