@@ -9,14 +9,18 @@ Here's a bevy of links to get you started.​
 - [Data and Performance Hub](http://transportation.austintexas.io/) — Public-facing content, applications, and data
 - [DTS Portal](http://atd.knack.com/dts) — Service Requests, Data Inventory, Technician Equipment Tracker
 - [Data & Technology Services ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board?repos=138333607) — Project management tool; see our guide at [How-to Zenhub](https://github.com/cityofaustin/atd-data-tech/wiki/How-to-ZenHub)
-- [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
+
+### How to connect to network G Drive from Mac
 - [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
-- [Document templates](https://drive.google.com/open?id=1Txqc8xGkwa3h9lrRoXGzGjLlVo0S8DA6)
+
+### Intranet & Wikis
+- [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 - [Private Wiki page](https://github.com/orgs/cityofaustin/teams/transportation/discussions/4) - This page is for onboarding info that shouldn't be open to the public web.
 
-📝 📚 DTS document storage and collaboration guidelines
+### 📝 📚Document storage and collaboration guidelines
 ​To prevent the proliferation of different versions of multi-editor documents, all collaborative documents are stored on the cloud:
 
+- [Document templates](https://drive.google.com/open?id=1Txqc8xGkwa3h9lrRoXGzGjLlVo0S8DA6)
 - ​[DTS Google Drive](https://drive.google.com/drive/folders/1fNmU-czryk5wJsn1gmb4WYUJJdut8Me7)​ - [​account setup](https://github.com/cityofaustin/transportation-data-tech/wiki/Google-account-setup)​​
 - [DTS Sharepoint/Teams drive](https://teams.microsoft.com/_#/tab::7dc26d1f-21aa-43dd-9dd9-ab25188b15a7/General?threadId=19:6125816a2bd34142a9b23fc916a968b8%40thread.skype&ctx=channel)
 
@@ -28,7 +32,7 @@ Any private documents such as personnel-related files should be stored on the H 
 
 Nothing should be stored on your local drive — the Windows C drive or Mac HD. 🙅‍♀️ ⚠️
 
-Use of personal devices
+### Use of personal devices
 If you use your personal computer for work at the any CoA office be advised that you should never directly connect to the CoA Ethernet network. You can connect to the CoA internal network via VPN when necessary. CTM runs occasional security scans for devices that shouldn't be on the network and if they discover your personal computer, they reserve the right to take your computer, run scans, and review files.
 
 ## Austin Transportation
