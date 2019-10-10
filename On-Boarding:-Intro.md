@@ -83,4 +83,4 @@ If you use your personal computer for work at the any CoA office be advised that
 
 ## Hardware
 
-- Dell Universal Docking Station Drivers: [Windows](https://www.dell.com/support/home/us/en/04/product-support/product/dell-universal-dock-d6000/drivers) | [Mac](https://www.displaylink.com/downloads/macos) (see [this](https://support.displaylink.com/knowledgebase/articles/1188004-macos-10-13-or-10-14-video-functionality-not-enab) if you're having issues on a Mac)
+- Dell Universal Docking Station Drivers: [Windows](https://www.dell.com/support/home/us/en/04/product-support/product/dell-universal-dock-d6000/drivers) | [Mac](https://www.displaylink.com/downloads/macos) (see [this](https://support.displaylink.com/knowledgebase/articles/1188004-macos-10-13-or-10-14-video-functionality-not-enab) or [this](https://support.displaylink.com/knowledgebase/articles/1916602-macos-catalina-10-15-screen-recording-permission) if you're having issues on a Mac)
