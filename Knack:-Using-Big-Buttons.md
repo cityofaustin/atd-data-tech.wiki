@@ -1,0 +1,1 @@
+Navigate to the settings cog on your application, click “API & Code”
