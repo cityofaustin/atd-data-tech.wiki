@@ -23,3 +23,4 @@ To document a new environment associated with the application, click on the +Add
 > * **Application ID** - For Knack applications, this can be obtained from the API & Code page. 
 > * **URL** - For Knack applications, insert the part after https://atd.knack.com/.
 > * **Notes** 
+> * **Date Deleted** - date the environment was deleted
