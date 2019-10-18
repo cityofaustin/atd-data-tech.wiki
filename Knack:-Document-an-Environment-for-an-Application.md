@@ -24,3 +24,7 @@ To document a new environment associated with the application, click on the +Add
 > * **URL** - For Knack applications, insert the part after https://atd.knack.com/.
 > * **Notes** 
 > * **Date Deleted** - date the environment was deleted
+
+Click the **Submit** Button.
+
+After submitting the form, the new environment record should be seen in the Environments table below. If you need to edit this record, click on the hyperlinked Edit icon in the Edit field. This will bring up the Edit Application form (similar to the Add New Application form) where you can make the necessary changes.
