@@ -8,3 +8,5 @@ If you need to create a new environment for an application, or delete an existin
    3. **Service Requests** - pertaining to the application. 
    4. **Environments** - associated with the application.
 
+To document a new environment associated with the application, click on the +Add Environment button. This should open the Add Environment form. 
+* Select the parent application from the drop down list.
