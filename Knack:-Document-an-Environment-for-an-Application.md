@@ -10,10 +10,13 @@ If you need to create a new environment for an application, or delete an existin
    > 4. **Environments** - associated with the application.
 
 To document a new environment associated with the application, click on the +Add Environment button. This should open the Add Environment form. 
-> * **Application** - Select the parent application from the drop down list.
-> * **Application Name** - Please make sure that the Application Name is formatted to include the environment. For example -Data and Technology Services Portal | PRODUCTION
-* **Environment** - Select the appropriate environment from the drop down menu. If the right terminology for the environment is not included in the drop down list, click on the 'Add New Option' hyperlink below to add one.
-> * **Environment Description**
-> * **Application ID** - For Knack applications, this can be obtained from the API & Code page. 
-> * **URL** - For Knack applications, insert the part after https://atd.knack.com/.
-> * **Notes** 
+  > * **Application** - Select the parent application from the drop down list.
+  > * **Application Name** - Please make sure that the Application Name is formatted to include the environment. 
+      For example -Data and Technology Services Portal | PRODUCTION
+  > * **Environment** - Select the appropriate environment from the drop down menu. If the right terminology for 
+      the environment is not included in the drop down list, click on the 'Add New Option' hyperlink below to add 
+      one.
+  > * **Environment Description**
+  > * **Application ID** - For Knack applications, this can be obtained from the API & Code page. 
+  > * **URL** - For Knack applications, insert the part after https://atd.knack.com/.
+  > * **Notes** 
