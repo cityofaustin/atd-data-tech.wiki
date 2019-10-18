@@ -87,7 +87,7 @@ See [here](https://github.com/cityofaustin/transportation-data-tech/wiki/Knack-%
 
 * ATD Forms
 
-* [Data and Technology Services Portal](https://atd.knack.com/dts#home/)
+* Data and Technology Services Portal
 
 * Finance and Purchasing System
 
