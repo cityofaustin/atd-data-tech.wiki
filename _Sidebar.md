@@ -10,7 +10,8 @@
     * [SSL Certificate Management](./Knack%3A-SSL-Certificate-Management)
     * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
-  * On Boarding
+    * [Document an Environment](https://github.com/cityofaustin/atd-data-tech/wiki/Document-an-Environment-for-an-Application 
+* On Boarding
     * [Checklist](./On-Boarding%3A-Checklist)
     * [Intro](./On-Boarding%3A-Intro)
   * PostgREST
