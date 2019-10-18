@@ -10,7 +10,7 @@
     * [SSL Certificate Management](./Knack%3A-SSL-Certificate-Management)
     * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
-    * [Document an Environment](./Knack%3A-an-Environment-for-an-Application)
+    * [Document an Environment](./Knack%3A-Document-an-Environment-for-an-Application)
 * On Boarding
     * [Checklist](./On-Boarding%3A-Checklist)
     * [Intro](./On-Boarding%3A-Intro)
