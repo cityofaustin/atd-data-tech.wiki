@@ -10,8 +10,6 @@ Here's a bevy of links to get you started.​
 - [DTS Portal](http://atd.knack.com/dts) — Service Requests, Data Inventory, Technician Equipment Tracker
 - [Data & Technology Services ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board?repos=138333607) — Project management tool; see our guide at [How-to Zenhub](https://github.com/cityofaustin/atd-data-tech/wiki/How-to-ZenHub)
 
-### How to connect to network G Drive from Mac
-- [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
 
 ### Intranet & Wikis
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
@@ -31,6 +29,10 @@ GIS files are stored on the [ATD departmental network G drive](https://coacd.org
 Any private documents such as personnel-related files should be stored on the H drive.
 
 Nothing should be stored on your local drive — the Windows C drive or Mac HD. 🙅‍♀️ ⚠️
+
+### How to connect to network G Drive from Mac
+_You will need to be either hard-connected to the City network or connected via VPN_
+- [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
 
 ### Use of personal devices
 If you use your personal computer for work at the any CoA office be advised that you should never directly connect to the CoA Ethernet network. You can connect to the CoA internal network via VPN when necessary. CTM runs occasional security scans for devices that shouldn't be on the network and if they discover your personal computer, they reserve the right to take your computer, run scans, and review files.
@@ -73,7 +75,7 @@ If you use your personal computer for work at the any CoA office be advised that
 
 ## VPN & Remote Access
 
-- CiscoAnyConnectVPN is the client we use to VPN onto the City network.
+- CiscoAnyConnectVPN is the client we use to VPN onto the City network. Here is a [Mac installer](https://drive.google.com/open?id=18mmPsxuxaDBhIPlRCMVoMoiHRYyXMjSC) and [instructions for installing and configuring to work in OSX Catalina](https://docs.google.com/document/d/1_RoFPflbpzvWOuSq7g2WbNidgPkbWdTmIoa4Fftf94Q/edit#). 
 - CTM Help Desk [Remote Access Request Form](https://apps.austintexas.gov/helpdesk/remote/)
 
 ## Tools
