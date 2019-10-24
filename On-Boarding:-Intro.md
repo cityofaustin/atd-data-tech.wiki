@@ -1,4 +1,4 @@
-### ​Welcome to the Data & Technology Services team! 👋
+### ​Welcome to the Austin Transportation Data & Technology Services team! 👋
 
 ---
 
@@ -15,7 +15,7 @@ Here's a bevy of links to get you started.​
 - [Division intranet](https://cityofaustin.sharepoint.com/sites/ATD/DTS/default.aspx)
 - [Private Wiki page](https://github.com/orgs/cityofaustin/teams/transportation/discussions/4) - This page is for onboarding info that shouldn't be open to the public web.
 
-### 📝 📚Document storage and collaboration guidelines
+### Document storage and collaboration guidelines 📝 📚
 ​To prevent the proliferation of different versions of multi-editor documents, all collaborative documents are stored on the cloud:
 
 - [Document templates](https://drive.google.com/open?id=1Txqc8xGkwa3h9lrRoXGzGjLlVo0S8DA6)
@@ -30,7 +30,7 @@ Any private documents such as personnel-related files should be stored on the H 
 
 Nothing should be stored on your local drive — the Windows C drive or Mac HD. 🙅‍♀️ ⚠️
 
-### How to connect to network G Drive from Mac
+#### How to connect to network G Drive from Mac
 _You will need to be either hard-connected to the City network or [connected via VPN](https://github.com/cityofaustin/atd-data-tech/wiki/On-Boarding%3A-Intro#vpn--remote-access)._
 From Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
 
