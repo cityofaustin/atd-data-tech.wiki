@@ -81,7 +81,8 @@ If you use your personal computer for work at the any CoA office be advised that
 ## Tools
 
 - [1 Password](http://1password.com/)
-- [City of Austin Slack](https://austininnovation.slack.com/signup)— our channels are #atd-data-tech​ and #atd-standup
+- [City of Austin Slack](https://austininnovation.slack.com/signup), in particular check out 
+     - #atd-data-tech​#atd-standup
 
 ## Hardware
 
