@@ -31,8 +31,8 @@ Any private documents such as personnel-related files should be stored on the H 
 Nothing should be stored on your local drive — the Windows C drive or Mac HD. 🙅‍♀️ ⚠️
 
 ### How to connect to network G Drive from Mac
-_You will need to be either hard-connected to the City network or connected via VPN_
-- [ATD departmental network G drive](https://coacd.org/dfs/ATD)​ — from Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
+_You will need to be either hard-connected to the City network or [connected via VPN](https://github.com/cityofaustin/atd-data-tech/wiki/On-Boarding%3A-Intro#vpn--remote-access)._
+From Finder on Mac: _Go > Connect to Server_ then type "smb://coacd.org/dfs/ATD" in the _Server Address_ field
 
 ### Use of personal devices
 If you use your personal computer for work at the any CoA office be advised that you should never directly connect to the CoA Ethernet network. You can connect to the CoA internal network via VPN when necessary. CTM runs occasional security scans for devices that shouldn't be on the network and if they discover your personal computer, they reserve the right to take your computer, run scans, and review files.
