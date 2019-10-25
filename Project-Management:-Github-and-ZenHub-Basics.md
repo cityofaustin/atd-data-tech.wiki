@@ -27,11 +27,25 @@ You can see a full list of our repos [here](https://github.com/orgs/cityofaustin
 Tracking our work in issues not only helps us stay organized, it gives us data on where we're spending our time. To create an issue, click the green "New issue" button in the upper right on the _Issues_ page or our [Zenhub board](https://github.com/cityofaustin/atd-data-tech/blob/master/.github/settings.yml#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). 
 ![Screenshot of the Issues page with the "New issue" button circled. ](https://github.com/cityofaustin/atd-data-tech/blob/master/images/Create-new-issue.png?raw=true)
 
-#### Assignees
+## Pipelines
+The Zenhub board uses a [Kanban](https://en.wikipedia.org/wiki/Kanban_board)-like format where issues are represented as cards and move across the board as they enter various stages of completion. Our workspace pipelines are: 
+* _**New Issues**_ - Awaiting triage by a product manager.* 
+* _**Icebox**_ - Recorded and understood, but not committed to. Lack evidence of overall value or applicability. We don't want to delete these and create a cycle of raising duplicate issues, so we keep them in our icebox with just enough information attached that we can pick it up some time in the future — if and when we choose to do so.
+* _**Needs Scoping**_ - Potential projects that require clarification or exploration. Gathering the information we will need to prioritize and assign these projects moving forward might entail a phone call, an email, or a discovery meeting.
+* _**Backlog**_ - Defined issues that are ready to be tackled by the team when the time comes. This pipeline is prioritized: the higher an issue is on this list, the higher the priority. Higher-priority items will typically have more in-depth information attached. 
+* _**On Deck**_ - Slated for work in the current sprint. During Sprint Planning, we pull all issues that we intend to work on during the sprint into _On Deck_. 
+* _**In Progress**_ - This one is self-explanatory. ;) Each Issue in this pipeline should have an assigned owner who is responsible for its completion. 
+* _**Review/QA**_ — Proposed as complete but awaiting approval before closure. Approval takes various forms depending on issue type. For issues connected to code requests, this might be a code review. For feature implementations, this may be acceptance testing. 
+
+**Note**
+When you create new issues that do _not_ need need PM eyes, make sure to promptly move them into the appropriate pipeline.  
+
+
+## Assignees
 
 An issue should be assigned to the person/people who will tackle it. This is important as it allows everyone to easily filter down to issues they are responsible for. 
 
-#### Estimates
+## Estimates
 
 Estimates are how we track the level of effort of issues. It is useful for 
 
@@ -47,7 +61,7 @@ Estimates are how we track the level of effort of issues. It is useful for
 - **5** = weeks
 - …Anything higher should be broken into an epic.
 
-#### Epics
+## Epics
 
 Epics are a powerful feature that ZenHub adds to Github. They allow you to group related tasks together and easily track them from one place. [Here is a solid guide to how they work](https://www.zenhub.com/blog/working-with-epics-in-github/). And [here is an example](https://github.com/cityofaustin/techstack/issues/1215) from another City of Austin project. 
 
@@ -61,13 +75,14 @@ In the end, epics can be used to group whatever makes sense for you and your col
 
 You can apply labels when you're looking at an individual issue by clicking the "Labels" link on the righthand side. You can also add labels in bulk from the *Issues* page or [our ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). We have a [standard list of labels](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Standard-Github-Labels) that we add to each repo when it's [created](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Creating-a-Repository). 
 
-You don't need to add all the labels to an issue as soon as you make it — sometimes it's helpful just to make sure you're getting tasks or requests into issues quickly, such as during a meeting with stakeholders. But before issues are moved from the _New Issues_ pipeline _Backlog_ they should have the following labels: 
+Labels are critical for filtering on the Zenhub board, so it's important to make sure every new issue has:
+- _**Workgroup**_ — the customer we're serving; `Workgroup: DTS` for internal work
+- _**Service**_ -  The service team the work will be handled by
+- _**Project**_ -  The project this issue belongs to. Note that not all issues will have a project. For example a bug report may be created for an application that is not in active development or a task will be created for DTS operations such as "Hire a temporary product manager" ... However, if a given issue *does* pertain to a particular project, it's important that it's labeled as such. 
 
+Optional labels include:
 - _**Impact**_ or _**Need**_ - to designate priority; _Need_ referring to features or enhancements while _Impact_ applies more to bugs 
 - _**Type**_ - The type of request or task 
-- _**Workgroup**_ — the customer we're serving; `Workgroup: DTS` for internal work
-- _**Service**_ -  The service category the work falls into
-
 
 ⚠️ Labels are removed when issues are transferred between repos. So make sure to move an issue to the correct repo _before_ labeling up. 
 
