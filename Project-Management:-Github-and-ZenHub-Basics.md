@@ -37,8 +37,7 @@ The Zenhub board uses a [Kanban](https://en.wikipedia.org/wiki/Kanban_board)-lik
 * _**In Progress**_ - This one is self-explanatory. ;) Each Issue in this pipeline should have an assigned owner who is responsible for its completion. 
 * _**Review/QA**_ — Proposed as complete but awaiting approval before closure. Approval takes various forms depending on issue type. For issues connected to code requests, this might be a code review. For feature implementations, this may be acceptance testing. 
 
-**Note**
-When you create new issues that do _not_ need need PM eyes, make sure to promptly move them into the appropriate pipeline.  
+*_When you create new issues that do _not_ need need PM eyes, make sure to promptly move them into the appropriate pipeline._  
 
 
 ## Assignees
