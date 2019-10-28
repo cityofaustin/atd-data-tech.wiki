@@ -74,14 +74,14 @@ In the end, epics can be used to group whatever makes sense for you and your col
 
 You can apply labels when you're looking at an individual issue by clicking the "Labels" link on the righthand side. You can also add labels in bulk from the *Issues* page or [our ZenHub board](https://github.com/cityofaustin/atd-data-tech#workspaces/data--tech-services-5caf7dc6ecad11531cc418ef/board). We have a [standard list of labels](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Standard-Github-Labels) that we add to each repo when it's [created](https://github.com/cityofaustin/atd-data-tech/wiki/Project-Management:-Creating-a-Repository). 
 
-Labels are critical for filtering on the Zenhub board, so it's important to make sure every new issue has:
+Labels are critical for filtering on the Zenhub board, **so it's important to make sure every new issue has**:
 - _**Workgroup**_ — the customer we're serving; `Workgroup: DTS` for internal work
-- _**Service**_ -  The service team the work will be handled by
-- _**Project**_ -  The project this issue belongs to. Note that not all issues will have a project. For example a bug report may be created for an application that is not in active development or a task will be created for DTS operations such as "Hire a temporary product manager" ... However, if a given issue *does* pertain to a particular project, it's important that it's labeled as such. 
+- _**Service**_ — The service team the work will be handled by
+- _**Project (if applicable)**_ — The project this issue belongs to; not all issues will have a project, e.g. a bug report for an application not in active development or a hardware purchase_ 
 
 Optional labels include:
-- _**Impact**_ or _**Need**_ - to designate priority; _Need_ referring to features or enhancements while _Impact_ applies more to bugs 
-- _**Type**_ - The type of request or task 
+- _**Impact**_ or _**Need**_ — to designate priority; _Need_ referring to features or enhancements while _Impact_ applies more to bugs 
+- _**Type**_ — The type of request or task 
 
 ⚠️ Labels are removed when issues are transferred between repos. So make sure to move an issue to the correct repo _before_ labeling up. 
 
