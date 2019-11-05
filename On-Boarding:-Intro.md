@@ -68,7 +68,7 @@ If you use your personal computer for work at the any CoA office be advised that
   - [Telework Request Form](./files/Telework_Request_Form_fillable.pdf)
     - In the "Justification" field, you can use this text snippet: "Telecommuting has important benefits to our team. It allows team members to focus on key tasks, it saves energy, and promotes a healthier work/life balance."
 
-**Training**
+### Training
 
 - [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 - [Workplace Harassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
