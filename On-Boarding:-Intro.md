@@ -72,7 +72,7 @@ If you use your personal computer for work at the any CoA office be advised that
 
 - [E-Timesheet Training (On-Network)](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 - [Workplace Harassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
-- [Free Lynda Video Training Access via Houston Public Library](https://austininnovation.slack.com/archives/DCGSZ10KH/p1572971621000200)
+- [Free Lynda Video Training Access via Houston Public Library](https://austininnovation.slack.com/archives/C04KZA1TX/p1562946735079000)
 
 ## VPN & Remote Access
 
