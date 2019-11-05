@@ -63,6 +63,9 @@ As per [Knack](https://support.knack.com/hc/en-us/articles/225973788-About-Knack
 **Attachment Size**  
 Files larger than 10 MB cannot be attached to a record. If there is a need to attach a file larger than 10 MB, please contact the administrator for assistance. 
 
+**Attachments**
+When designing an application, an attachment table is preferred to an attachment field, to facilitate multiple attachments. 
+
 ### Password Control
 
 - Knack custom password settings
