@@ -118,3 +118,9 @@ Prior to editing Knack applications, it's important to log your work, and schedu
    5.  Select the **'Date/Time'** to reflect your work (This will prompt more menu items)
    6.  Fill in all required information
    7.  Select **'Submit'**
+
+## Training Users 
+   1.  Recruit someone who has not been involved in the process so far to do UAT. 
+   2.  Ask product owner to keep builder/ product manager in the loop for all app related communication to their team. 
+   3.  Aim for a user training plan that involves users at different user levels. 
+   4.  Communicate with product owner how user testing and training will help with application adoption.
