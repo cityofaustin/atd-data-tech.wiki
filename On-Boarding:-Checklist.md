@@ -20,7 +20,7 @@
 | Mouse | Hardware | DTS Systems Admin|
 | Calendar - Monthly Team Meeting | Misc | DTS Admin |
 | Calendar - Supervisor 1:1  | Misc | DTS Supervisor |
-| Telecommute Approval | Misc | |
+| Telecommute Approval | Misc | [Telework Checklist](https://github.com/cityofaustin/atd-data-tech/wiki/files/telework_checklist.pdf) & [Telework Request Form](https://github.com/cityofaustin/atd-data-tech/wiki/files/Telework_Request_Form_fillable.pdf) |
 | Website Bio | Misc | DTS Web Admin|
 | Tour | First Day | |
 | Introductions | First Day | |
