@@ -88,6 +88,7 @@ If you use your personal computer for work at the any CoA office be advised that
      - #atd-dev​
      - #atd-product​ 
      - #atd-standup — everyone on the DTS team posts a daily standup here
+- Video Conferencing: You should be able to add a Skype conference call to any Outlook calendar item
 
 ## Hardware
 
