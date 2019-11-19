@@ -1,10 +1,9 @@
-# Welcome to our wiki.
-Look at the right sidebar for a table on contents of our documentation ➡️ 
+Welcome to our wiki! Look at the right sidebar for a table on contents of our documentation ➡️ 
 
 🚥 🚥 🚥 🚥 🚥 🚥 🚥 
 
-# About Data & Technology Services 
-## Mission 
+# About 
+## Our Mission 
 We leverage high quality data and modern technologies to empower Austin Transportation staff to improve operations, make data-informed decisions, and deliver excellent mobility services to the Austin community. We solve real problems for real people. 
 
 ## How We Work
