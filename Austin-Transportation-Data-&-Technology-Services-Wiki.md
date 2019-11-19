@@ -1,7 +1,7 @@
-# Welcome to our wiki
+# Welcome to our wiki.
 Look at the right sidebar for a table on contents of our documentation ➡️ 
 
-🚥 🚶 🛴 🚲 🚗 🚚 🚌 🚥 
+🚥 🚥 🚥 🚥 🚥 🚥 🚥 
 
 # About Data & Technology Services 
 ## Mission 
