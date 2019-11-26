@@ -74,7 +74,13 @@ If you use your personal computer for work at the any CoA office be advised that
 - [Workplace Harassment Training](http://coaspweb1/sites/PWD/PWU/SitePages/ATDLearn.aspx)
 - [Free Lynda Video Training Access via Houston Public Library](https://austininnovation.slack.com/archives/C04KZA1TX/p1562946735079000)
 
-## VPN & Remote Access
+## Network
+
+### Wifi
+Cameron Road: `coa-atd-secure-wifi` — password in 1password
+
+
+### VPN & Remote Access
 
 - CiscoAnyConnectVPN is the client we use to VPN onto the City network. Here is a [Mac installer](https://drive.google.com/open?id=18mmPsxuxaDBhIPlRCMVoMoiHRYyXMjSC) and [instructions for installing and configuring to work in OSX Catalina](https://docs.google.com/document/d/1_RoFPflbpzvWOuSq7g2WbNidgPkbWdTmIoa4Fftf94Q/edit#). 
 - CTM Help Desk [Remote Access Request Form](https://apps.austintexas.gov/helpdesk/remote/)
