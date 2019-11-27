@@ -87,7 +87,7 @@ For most of these, I just use the default by pressing my `Enter` key.
 Once the job is complete, the new Sidebar code should be pushed back to Github Wikis and you earned yourself a taco 🌮.
 
 
-## Step 4: If You Want to Update the Sidebar Gain
+## Step 4: If You Want to Update the Sidebar Again
 
 So, you've made another change to re-generate the sidebar.
 
