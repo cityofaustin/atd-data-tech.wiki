@@ -1,3 +1,4 @@
+  * [Home](./Home)
   * [Docker](./Docker)
   * [Dockless Mobility](./Dockless-Mobility)
   * Github
@@ -5,13 +6,16 @@
   * [Hardware configuration](./Hardware-configuration)
   * Knack
     * [Application Overview](./Knack%3A-Application-Overview)
+    * [Document an Environment for an Application](./Knack%3A-Document-an-Environment-for-an-Application)
     * [Functionality Guide](./Knack%3A-Functionality-Guide)
+    * [Github Workflow](./Knack%3A-Github-Workflow)
     * [How to Update Custom Code in Github](./Knack%3A-How-to-Update-Custom-Code-in-Github)
+    * [Mobile Optimization](./Knack%3A-Mobile-Optimization)
     * [SSL Certificate Management](./Knack%3A-SSL-Certificate-Management)
-    * [SSO   ADFS Setup](./Knack%3A-SSO---ADFS-Setup)
+    * [SSO ADFS Setup](./Knack%3A-SSO-ADFS-Setup)
     * [Style Guide](./Knack%3A-Style-Guide)
-    * [Document an Environment](./Knack%3A-Document-an-Environment-for-an-Application)
-* On Boarding
+    * [Using Big Buttons](./Knack%3A-Using-Big-Buttons)
+  * On Boarding
     * [Checklist](./On-Boarding%3A-Checklist)
     * [Intro](./On-Boarding%3A-Intro)
   * PostgREST
@@ -21,7 +25,6 @@
   * Project Management
     * [Creating a Repository](./Project-Management%3A-Creating-a-Repository)
     * [Github and ZenHub Basics](./Project-Management%3A-Github-and-ZenHub-Basics)
-    * [Standard Github Labels](./Project-Management%3A-Standard-Github-Labels)
   * [Python](./Python)
   * [Server Operation](./Server-Operation)
   * [Using Google as a City employee](./Using-Google-as-a-City-employee)
