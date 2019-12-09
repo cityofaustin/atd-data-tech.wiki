@@ -25,6 +25,7 @@
 #### Project Management
 * [Creating a Repository](./Project-Management%3A-Creating-a-Repository)
 * [Github and ZenHub Basics](./Project-Management%3A-Github-and-ZenHub-Basics)
+* [Release Management Process](./Release-Management-Process)
 #### [Python](./Python)
 #### [Server Operation](./Server-Operation)
 #### [Using Google as a City employee](./Using-Google-as-a-City-employee)
