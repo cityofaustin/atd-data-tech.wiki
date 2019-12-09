@@ -1,7 +1,7 @@
 # Release Management Workflow
 
 - Plan Release (Product Manager & Dev Lead)
-- (Add technical details)
+- Dev team completes all issues in planned release (Dev Team)
 - Create pull request (Dev Lead) Example: https://github.com/cityofaustin/atd-vz-data/pull/496
 - QA pull request in Stage environment (Product Manager)
 - QA smoke tests (create list of smoke tests per product/project) (Product Manager)
