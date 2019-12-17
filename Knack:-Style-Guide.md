@@ -14,7 +14,9 @@ Use Gimp software to create banner
 background color
 - HTML: ![#163f63](https://placehold.it/15/163f63/000000?text=+) `#163f63` - Background Color
 - RGB: ![#22, 63, 110](https://placehold.it/15/163f63/000000?text=+) `#163f63` - Background Color
-- Font: `Roboto`
+- Font: `Standard`
+- Size: `650 x 100`px, `800 x 150`px
+- Layout: (white) City Logo, first line: Name of application, second line: Austin Transportation Department
 
 ## Field Naming Conventions
 
