@@ -1,10 +1,20 @@
-TODO:
+# Table of Contents
 - Banner Image
+- Field Naming Conventions
+- Object Naming Conventions
 - Colors
 - Icons
 - Layout
 - Page naming conventions
 - Page url conventions
+
+## Banner Image
+Example: [ATD Forms banner](https://s3.amazonaws.com/assets.knackhq.com/assets/5ca25947f6973855115f5b58/logos/banner_cropped_small_atd_forms.png)
+Use Gimp software to create banner
+background color
+- HTML: ![#163f63](https://placehold.it/15/163f63/000000?text=+) `#163f63` - Background Color
+- RGB: ![#22, 63, 110](https://placehold.it/15/163f63/000000?text=+) `#163f63` - Background Color
+- Font: `Roboto`
 
 ## Field Naming Conventions
 
@@ -70,3 +80,9 @@ Follow these guidelines when naming fields:
 - ![#cd7070](https://placehold.it/15/cd7070/000000?text=+) `#cd7070` - New
 - ![#5c68ff](https://placehold.it/15/5c68ff/000000?text=+) `#5c68ff` - In Progress
 - ![#67b36a](https://placehold.it/15/67b36a/000000?text=+) `#67b36a` - Repairs Completed
+
+# Icons
+## Most commonly used
+🕐
+⚙️ 
+💳 
