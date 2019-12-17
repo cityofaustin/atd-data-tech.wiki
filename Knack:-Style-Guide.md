@@ -6,7 +6,7 @@
 - Icons
 - Layout
 - Page naming conventions
-- Page url conventions
+- Page URL conventions
 
 ## Banner Image
 Example: [ATD Forms banner](https://s3.amazonaws.com/assets.knackhq.com/assets/5ca25947f6973855115f5b58/logos/banner_cropped_small_atd_forms.png)
@@ -53,7 +53,7 @@ Follow these guidelines when naming fields:
 - ![#4daf4a](https://placehold.it/15/4daf4a/000000?text=+) `#4daf4a` - Approved
 - ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000` - Rejected
 
-## Data Tracker Colors
+## Data Tracker Colors & Icons
 - ![#E41A1C](https://placehold.it/15/E41A1C/000000?text=+) `#E41A1C` - Need To Be Issued `fa fa-exclamation-triangle`
 - ![#367DB7](https://placehold.it/15/367DB7/000000?text=+) `#367DB7` - Issued `fa fa-truck` 
 - ![#974DA2](https://placehold.it/15/974DA2/000000?text=+) `#974DA2` - Needs GIS `fa fa-map-marker`
@@ -62,7 +62,7 @@ Follow these guidelines when naming fields:
 - ![#777777](https://placehold.it/15/777777/000000?text=+) `#777777` - Closed `fa fa-check-circle`
 - ![#777777](https://placehold.it/15/777777/000000?text=+) `#777777` - Cancelled `fa fa-close`
 
-## Finance and Purchasing Colors
+## Finance and Purchasing Colors & Icons
 - ![#f5901f](https://placehold.it/15/f5901f/000000?text=+) `#f5901f` - Orange
 - ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Not Submitted
 - ![#ff9b9c](https://placehold.it/15/ff9b9c/000000?text=+) `#ff9b9c` - Returned
@@ -81,8 +81,23 @@ Follow these guidelines when naming fields:
 - ![#5c68ff](https://placehold.it/15/5c68ff/000000?text=+) `#5c68ff` - In Progress
 - ![#67b36a](https://placehold.it/15/67b36a/000000?text=+) `#67b36a` - Repairs Completed
 
-# Icons
-## Most commonly used
-🕐
-⚙️ 
-💳 
+# Layout
+## Form Layout
+- Follow one column form layout (typically best responsive layout, optimized for tablet/phones)
+- Use default settings for layout
+- Add Attachments, Add Comments 
+  - (Setup: `Display page in modal popup`)
+    - If modal popup, can remove the title of the form as it is redundant
+
+## Button Layout
+- Depending on business process we do two things
+1. Add `menu`, add `new page` for form/button (cleaner look, not as efficient)
+2. Add `form directly onto page` (not as clean of a look, but usually highly efficient for user especially if they have to enter lots of information)
+
+## Page naming conventions
+- want to make sure the page names are simple yet descriptive
+  - ex. `Note` (isn't as descriptive), `Page Note` (is more descriptive of what kind of page it is)
+
+## Page URL conventions
+- Don't want to have duplicate url names 
+  - Ex. `add-attachments`, if another attachment form is created with the same name, the page url will automatically go to `add-attachments2` and incrementally go up. (this does not look great)
