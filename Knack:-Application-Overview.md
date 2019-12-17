@@ -49,7 +49,7 @@
 
 
 **Code Documentation**
-- [Knack Mobile Optimization](https://github.com/cityofaustin/atd-data-tech/wiki/Knack-Mobile-Optimization)
+- [Knack Mobile Optimization](https://github.com/cityofaustin/atd-data-tech/wiki/Knack%3A-Mobile-Optimization)
 
 **Code Versioning**
 
