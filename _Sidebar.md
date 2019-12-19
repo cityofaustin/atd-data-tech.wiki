@@ -15,7 +15,7 @@
 * [SSO ADFS Setup](./Knack%3A-SSO-ADFS-Setup)
 * [Style Guide](./Knack%3A-Style-Guide)
 * [Using Big Buttons](./Knack%3A-Using-Big-Buttons)
-* [Application Go Live](./Knack%3A-Application-Go-Live)
+* [Application Go Live](https://github.com/cityofaustin/atd-data-tech/wiki/Application-Go-Live)
 #### On Boarding
 * [Checklist](./On-Boarding%3A-Checklist)
 * [Intro](./On-Boarding%3A-Intro)
