@@ -95,7 +95,9 @@ Cameron Road: `coa-atd-secure-wifi` — password in 1password
      - #atd-dev​
      - #atd-product​ 
      - #atd-standup — everyone on the DTS team posts a daily standup here
-- Video Conferencing: You should be able to add a Skype conference call to any Outlook calendar item
+- Video Conferencing: You should be able to add a Skype or Teams meeting to any Outlook calendar item. 
+     - [Welcome to MS Teams Video](https://support.office.com/en-us/article/video-welcome-to-microsoft-teams-b98d533f-118e-4bae-bf44-3df2470c2b12)
+     - [MS Teams FAQ](https://teams.microsoft.com/_#/help)
 
 ## Hardware
 
