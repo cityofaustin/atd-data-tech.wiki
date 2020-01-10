@@ -125,7 +125,7 @@ Prior to editing Knack applications, it's important to log your work, and schedu
 
 ## Object Creation 
    1. Always place derived field after source fields, for example a text formula field or equation field should be placed lower than the source field.
-   2. To avoid corrupted field, don't overwrite text formula or equation fields. Start a new field when trying an alternative approach.
+   2. To avoid corrupted fields, don't overwrite text formula or equation fields. Start a new field when trying an alternative approach.
    3. If calculated fields are not refreshing as expected, create a dummy field and run an update all records process with that dummy field (for example, update a dummy date field to current date) to initiate the refresh process.
 
 ## Training Users 
