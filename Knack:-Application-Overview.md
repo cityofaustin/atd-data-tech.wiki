@@ -123,6 +123,11 @@ Prior to editing Knack applications, it's important to log your work, and schedu
    6.  Fill in all required information
    7.  Select **'Submit'**
 
+## Object Creation 
+   1. Always place derived field after source fields, for example a text formula field or equation field should be placed lower than the source field.
+   2. To avoid corrupted field, don't overwrite text formula or equation fields. Start a new field when trying an alternative approach.
+   3. If calculated fields are not refreshing as expected, create a dummy field and run an update all records process with that dummy field (for example, update a dummy date field to current date) to initiate the refresh process.
+
 ## Training Users 
    1.  Recruit someone who has not been involved in the process so far to do UAT. 
    2.  Ask product owner to keep builder/ product manager in the loop for all app related communication to their team. 
