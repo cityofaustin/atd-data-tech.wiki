@@ -1,7 +1,17 @@
 Knack supports Active Directory Single Sign On (SSO). Here's how to set it up.
 
-1. As a first step, open a help desk ticket and let them know you’d like to configure ADFS for one of your applications. They will need to provide you with their ADFS metadata, which contains configuration data for completing the setup. At time of writing, that data was available here:
-https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
+1. As a first step, open a help desk ticket and let them know you’d like to configure ADFS for one of your applications. 
+* Log into the City's ServiceNow Portal 
+* Indicate you want to set up `Active Directory` on an application
+* Provide a copy of the application metadata 
+  * Open the Knack builder and navigate to the login page where you want to add ADFS. 
+  * Click on the Login Form to bring up the editing interface. 
+  * From the `Options` tab, click on the link `Metadata`. 
+  * Right click an select `View page source` (_copy and paste)
+  * Save the metadata information in a .txt format and attach to service desk ticket
+
+_They (CTM) will need to provide you with their ADFS metadata, which contains configuration data for completing the setup. At time of writing, that data was available here:
+https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml_
 
 2. You will need to locate our self-signed SSL (X.509) certificate for your app. It is stored in 1Password as **Self-Signed x509 SSL Certificates for SAML/ADFS**. Once you've located the certificate, you can continue to Step 3.
 
@@ -9,7 +19,7 @@ https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml
 
 3. Now you’ll configure the authentication provider in your knack app. Open the Knack builder and navigate to the login page where you want to add ADFS. Click on the Login Form to bring up the editing interface.
 
-4. From the Options tab, click on the link to Add a custom SSO provider. Complete the fields as follows:
+4. From the `Options` tab, click on the link to `Add a custom SSO provider`. Complete the fields as follows:
 
 **Provider type**: SAML 1.1 or 2.0
 
