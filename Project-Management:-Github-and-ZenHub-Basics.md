@@ -46,19 +46,15 @@ An issue should be assigned to the person/people who will tackle it. This is imp
 
 ## Estimates
 
-Estimates are how we track the level of effort of issues. It is useful for 
+Estimates are how we track the level of effort of issues. This is useful for 
 
 - Sprint planning to see when a person or team has too many issues (or too few!) issues assigned to them
 - Stakeholder discussions when prioritizing features — being able to show stakeholders easily that we can accomplish, say, three small tasks, two medium, or one large 
 - [Velocity tracking](https://www.zenhub.com/blog/track-your-speed-of-work-with-agile-velocity-charts/), which helps us predict the likelihood we can complete things by a given date
 
-[This is a good article](https://help.zenhub.com/support/solutions/articles/43000010347-estimate-work-using-story-points) about the hows and whys of estimates with ZenHub. Note that we have chosen a kind of hybrid approach using very rough time estimates to assign points instead of precise time durations or fully-abstract relative story points. 
+[This is a good article](https://help.zenhub.com/support/solutions/articles/43000010347-estimate-work-using-story-points) about the hows and whys of estimates with ZenHub. 
 
-- **1** = minutes
-- **2** = hours
-- **3** = days
-- **5** = weeks
-- …Anything higher should be broken into an epic.
+![Estimates (1-5) align with shirt sizes (xs-xxl). Complexity, uncertainty, and time increase as numbers/sizes increase](https://github.com/cityofaustin/atd-data-tech/blob/master/images/Relative-estimates.png)
 
 ## Epics
 
