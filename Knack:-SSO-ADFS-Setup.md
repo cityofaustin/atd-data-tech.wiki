@@ -27,7 +27,10 @@ https://sts.austintexas.gov/federationmetadata/2007-06/federationmetadata.xml_
 
 **Issuer**: This needs to uniquely and globally identify your app, so use the base URL for your app. E.g.; `atd.knack.com/your-app-name`.
 
-**Identity Provider's certificate**: Find the provider certificate in the metadata under the Signature tag, then the KeyInfo tag, then the X509Certificate tag. You will need to copy the text from the certificate and paste it into the Knack field. Note that you will also need to prepend `-----BEGIN CERTIFICATE-----` and append `-----END CERTIFICATE-----` to the data you paste in the certificate field.
+**Identity Provider's certificate**: Find the provider certificate in the metadata under the Signature tag, then the KeyInfo tag, then the X509Certificate tag. 
+
+![x509](https://github.com/cityofaustin/atd-data-tech/blob/master/images/x509_cert.png)
+You will need to copy the text from the certificate and paste it into the Knack field. Note that you will also need to prepend `-----BEGIN CERTIFICATE-----` and append `-----END CERTIFICATE-----` to the data you paste in the certificate field.
 
 You can use the [SAMLTool Certificate Formatter](https://www.samltool.com/format_x509cert.php) to make sure the certificate is properly formatted. Just paste the certificate in the box at the top of the page, and click "Format X.509 Certificate." Then copy the contents of output box labeled "X.509 cert with header". 
 
